@@ -1,16 +1,20 @@
 """
-Command line runner for the Music Recommender Simulation.
+Command line runner for Phantom Melody v2.0.
 
-This file helps you quickly run and test your recommender.
-
-You will implement the functions in recommender.py:
-- load_songs
-- score_song
-- recommend_songs
+Modes:
+  python -m src.main           — run all profiles through the full agent pipeline
+  python -m src.main --classic — use the original scoring-only path (no LLM)
 """
+import argparse
+import os
+import sys
+
+# Bootstrap logging before any other import
+sys.path.insert(0, os.path.dirname(__file__))
+from logging_config import setup_logging
+setup_logging()
 
 from tabulate import tabulate
-
 from recommender import load_songs, recommend_songs
 
 
@@ -27,8 +31,6 @@ from recommender import load_songs, recommend_songs
 #   genre match   +2.0  |  mood match +1.0
 #   energy sim    +1.0  |  acoustic sim +1.0   → max 5.0
 # ---------------------------------------------------------------------------
-
-# --- Distinct "normal" profiles -------------------------------------------
 
 HIGH_ENERGY_POP = {
     "name": "High-Energy Pop",
@@ -55,9 +57,6 @@ DEEP_INTENSE_ROCK = {
 }
 
 CONFLICTING_ENERGY_MOOD = {
-    # High energy (0.9) but sad mood.  The +2 genre bonus and +1 energy
-    # similarity can easily bury the mood signal, surfacing upbeat songs
-    # instead of genuinely sad ones.
     "name": "Adversarial: High Energy + Sad Mood",
     "favorite_genre": "pop",
     "favorite_mood": "sad",
@@ -66,9 +65,6 @@ CONFLICTING_ENERGY_MOOD = {
 }
 
 GENRE_DESERT = {
-    # Genre ("classical") does not exist in the CSV.  The system should
-    # still return k songs ranked by the continuous dimensions alone
-    # (energy + acousticness), never scoring more than 3.0 / 5.0.
     "name": "Adversarial: Unknown Genre",
     "favorite_genre": "classical",
     "favorite_mood": "relaxed",
@@ -77,9 +73,6 @@ GENRE_DESERT = {
 }
 
 PERFECTLY_NEUTRAL = {
-    # Every preference sits at the midpoint (0.5).  Energy and acousticness
-    # similarities compress to a narrow band, so genre/mood become the only
-    # real tiebreakers.  Also tests that no division-by-zero or NaN occurs.
     "name": "Adversarial: Perfectly Neutral",
     "favorite_genre": "ambient",
     "favorite_mood": "chill",
@@ -88,19 +81,12 @@ PERFECTLY_NEUTRAL = {
 }
 
 EXTREME_ACOUSTIC_SEEKER = {
-    # Wants maximum acousticness (1.0) AND maximum energy (1.0) — physically
-    # contradictory in practice (fully acoustic songs are rarely high-energy).
-    # Tests whether the scoring formula rewards impossible ideals gracefully.
     "name": "Adversarial: Max Acoustic + Max Energy",
     "favorite_genre": "folk",
     "favorite_mood": "intense",
     "target_energy": 1.00,
     "acoustic_preference": 1.00,
 }
-
-# ---------------------------------------------------------------------------
-# Run all profiles
-# ---------------------------------------------------------------------------
 
 ALL_PROFILES = [
     HIGH_ENERGY_POP,
@@ -113,10 +99,13 @@ ALL_PROFILES = [
 ]
 
 
+# ---------------------------------------------------------------------------
+# Classic (scoring-only) path — no LLM, no API key required
+# ---------------------------------------------------------------------------
+
 def run_profile(user_prefs: dict, songs: list, k: int = 5) -> None:
     name = user_prefs.get("name", "Unnamed Profile")
-    # Build a clean prefs dict without the display-only "name" key
-    prefs = {k: v for k, v in user_prefs.items() if k != "name"}
+    prefs = {key: v for key, v in user_prefs.items() if key != "name"}
 
     print("\n" + "=" * 72)
     print(f"  Profile : {name}")
@@ -138,10 +127,67 @@ def run_profile(user_prefs: dict, songs: list, k: int = 5) -> None:
     print()
 
 
+# ---------------------------------------------------------------------------
+# Agent path — RAG + Claude agentic loop + NLG explanations
+# ---------------------------------------------------------------------------
+
+def run_profile_agent(user_prefs: dict, songs: list, k: int = 5) -> None:
+    from agent.orchestrator import run
+
+    name = user_prefs.get("name", "Unnamed Profile")
+    prefs = {key: v for key, v in user_prefs.items() if key != "name"}
+
+    print("\n" + "=" * 72)
+    print(f"  Profile : {name}  [agent mode]")
+    print(f"  Genre   : {prefs['favorite_genre']}    Mood: {prefs['favorite_mood']}")
+    print(f"  Energy  : {prefs['target_energy']}       Acoustic: {prefs['acoustic_preference']}")
+    print("=" * 72)
+
+    result = run(prefs, songs, k=k)
+
+    if not result["ok"]:
+        print("  [ERROR] Input validation failed:")
+        for err in result["errors"]:
+            print(f"    - {err}")
+        print()
+        return
+
+    if result["warnings"]:
+        print("  [WARNINGS]")
+        for w in result["warnings"]:
+            print(f"    ! {w}")
+        print()
+
+    print(result["agent_response"])
+    print()
+
+
+# ---------------------------------------------------------------------------
+# Entry point
+# ---------------------------------------------------------------------------
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Phantom Melody v2.0 music recommender")
+    parser.add_argument(
+        "--classic",
+        action="store_true",
+        help="Use the original scoring-only path (no LLM, no API key required)",
+    )
+    args = parser.parse_args()
+
     songs = load_songs("data/songs.csv")
-    for profile in ALL_PROFILES:
-        run_profile(profile, songs, k=5)
+
+    if args.classic:
+        for profile in ALL_PROFILES:
+            run_profile(profile, songs, k=5)
+    else:
+        try:
+            from dotenv import load_dotenv
+            load_dotenv()
+        except ImportError:
+            pass
+        for profile in ALL_PROFILES:
+            run_profile_agent(profile, songs, k=5)
 
 
 if __name__ == "__main__":

@@ -1,6 +1,9 @@
 from typing import List, Dict, Tuple
 from dataclasses import dataclass
 import csv
+import logging
+
+logger = logging.getLogger(__name__)
 
 
 @dataclass
@@ -42,12 +45,31 @@ class Recommender:
         self.songs = songs
 
     def recommend(self, user: UserProfile, k: int = 5) -> List[Song]:
-        # TODO: Implement recommendation logic
-        return self.songs[:k]
+        prefs = {
+            "favorite_genre": user.favorite_genre,
+            "favorite_mood": user.favorite_mood,
+            "target_energy": user.target_energy,
+            "acoustic_preference": user.acoustic_preference,
+        }
+        song_dicts = [s.__dict__ for s in self.songs]
+        results = recommend_songs(prefs, song_dicts, k=k)
+        scored_ids = {r[0]["id"]: r[1] for r in results}
+        ranked = sorted(
+            [s for s in self.songs if s.id in scored_ids],
+            key=lambda s: scored_ids[s.id],
+            reverse=True,
+        )
+        return ranked
 
     def explain_recommendation(self, user: UserProfile, song: Song) -> str:
-        # TODO: Implement explanation logic
-        return "Explanation placeholder"
+        prefs = {
+            "favorite_genre": user.favorite_genre,
+            "favorite_mood": user.favorite_mood,
+            "target_energy": user.target_energy,
+            "acoustic_preference": user.acoustic_preference,
+        }
+        _, reasons = score_song(song.__dict__, prefs)
+        return "\n".join(f"* {r}" for r in reasons)
 
 
 # ---------------------------------------------------------------------------
@@ -86,7 +108,7 @@ MOOD_SIMILARITY: Dict[Tuple[str, str], float] = {
 
 def load_songs(csv_path: str) -> List[Dict]:
     """Parse a CSV file of songs and return a list of dicts with typed numeric fields."""
-    print(f"Loading songs from {csv_path}...")
+    logger.info("Loading songs from %s", csv_path)
     songs = []
     with open(csv_path, newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f)
