@@ -19,3 +19,153 @@ id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness
 18,Crying in the Club,Lumi Rose,pop,sad,0.68,116,0.32,0.76,0.15
 19,Waves of Regret,Ember Shore,soul,melancholic,0.44,76,0.38,0.52,0.55
 20,Break of Dawn,Solaris,electronic,uplifting,0.80,128,0.88,0.86,0.07
+21,Neon Butterfly,Iris Vega,pop,happy,0.79,120,0.88,0.83,0.12
+22,Caffeine Dreams,LoRoom,lofi,chill,0.38,74,0.61,0.57,0.80
+23,Thunder Protocol,Voltline,rock,intense,0.89,148,0.42,0.64,0.11
+24,Windowsill Daydream,Paper Lanterns,lofi,relaxed,0.30,68,0.64,0.48,0.90
+25,Pulse Check,Max Pulse,pop,energetic,0.91,134,0.80,0.90,0.06
+26,Cosmic Drift,Orbit Bloom,ambient,chill,0.22,55,0.58,0.35,0.96
+27,Blue Vinyl Morning,Slow Stereo,jazz,relaxed,0.40,88,0.74,0.58,0.87
+28,Retrograde,Neon Echo,synthwave,moody,0.78,108,0.44,0.76,0.20
+29,Deep Work Mode,LoRoom,lofi,focused,0.36,82,0.57,0.55,0.82
+30,City Lights After Dark,Indigo Parade,indie pop,happy,0.74,126,0.85,0.80,0.38
+31,Run It Up,Cipher Keys,hip-hop,energetic,0.88,98,0.78,0.91,0.07
+32,Velvet Touch,Velvet Dusk,r&b,romantic,0.58,84,0.80,0.72,0.28
+33,Salsa Negra,Casa Sol,latin,dance,0.90,108,0.92,0.96,0.10
+34,Blood and Iron,Shatter Kings,metal,aggressive,0.98,172,0.25,0.52,0.02
+35,Lonesome Highway,Prairie Winds,country,nostalgic,0.48,84,0.60,0.58,0.78
+36,Voltage Rush,Skyfield,edm,euphoric,0.95,142,0.87,0.94,0.03
+37,Empty Spaces,Maeve Hollow,folk,sad,0.28,65,0.24,0.40,0.93
+38,Mascara Running,Lumi Rose,pop,sad,0.65,114,0.30,0.74,0.18
+39,Last November,Ember Shore,soul,melancholic,0.42,74,0.35,0.50,0.58
+40,Hyperion,Solaris,electronic,uplifting,0.83,130,0.86,0.88,0.06
+41,Tangerine Skies,Aurora Mesh,pop,happy,0.77,122,0.90,0.84,0.14
+42,Study Hall 3AM,Static Leaf,lofi,focused,0.34,76,0.60,0.52,0.85
+43,Aftershock,Voltline,rock,aggressive,0.93,156,0.40,0.68,0.08
+44,Autumn Study,Paper Lanterns,lofi,chill,0.33,70,0.58,0.51,0.89
+45,Headrush,Max Pulse,pop,energetic,0.92,138,0.78,0.91,0.05
+46,Event Horizon,Orbit Bloom,ambient,moody,0.20,52,0.40,0.30,0.97
+47,Smoke and Satin,Slow Stereo,jazz,romantic,0.44,92,0.78,0.62,0.84
+48,Chrome Highways,Neon Echo,synthwave,moody,0.82,112,0.46,0.78,0.19
+49,Zone In,LoRoom,lofi,focused,0.38,80,0.62,0.58,0.79
+50,Pink Lemonade Summer,Indigo Parade,indie pop,happy,0.80,128,0.89,0.85,0.32
+51,Crowned,Cipher Keys,hip-hop,energetic,0.86,96,0.74,0.87,0.09
+52,Slow Burn,Velvet Dusk,r&b,romantic,0.52,82,0.77,0.68,0.32
+53,Mambo Nights,Casa Sol,latin,dance,0.88,106,0.91,0.93,0.11
+54,Ruin Everything,Shatter Kings,metal,aggressive,0.96,165,0.28,0.54,0.04
+55,Wildflower Fields,Prairie Winds,country,happy,0.60,90,0.72,0.65,0.72
+56,Circuit Breaker,Skyfield,edm,euphoric,0.97,145,0.84,0.95,0.02
+57,Weathered Pages,Maeve Hollow,folk,melancholic,0.26,62,0.22,0.38,0.95
+58,Glass Hearts,Lumi Rose,pop,sad,0.62,112,0.28,0.72,0.20
+59,Harbor Lights,Ember Shore,soul,nostalgic,0.46,78,0.55,0.54,0.52
+60,Stardust Protocol,Solaris,electronic,uplifting,0.85,132,0.90,0.87,0.05
+61,Better Days Ahead,Aurora Mesh,pop,uplifting,0.75,118,0.88,0.82,0.16
+62,Amber Dust,Static Leaf,lofi,chill,0.36,72,0.63,0.54,0.83
+63,Earthquake Season,Voltline,rock,intense,0.91,150,0.38,0.65,0.09
+64,Rain on Glass,Paper Lanterns,lofi,relaxed,0.32,70,0.55,0.50,0.88
+65,Sprint Mode,Max Pulse,pop,intense,0.94,136,0.75,0.89,0.04
+66,Nebula Drift,Orbit Bloom,ambient,chill,0.25,58,0.62,0.38,0.94
+67,Late Night Quartet,Slow Stereo,jazz,chill,0.38,85,0.72,0.56,0.91
+68,Digital Ghost,Neon Echo,synthwave,moody,0.76,106,0.42,0.74,0.24
+69,Flow State,LoRoom,lofi,focused,0.39,82,0.60,0.59,0.80
+70,Glitter and Gum,Indigo Parade,indie pop,happy,0.72,122,0.87,0.81,0.36
+71,Street Sermon,Cipher Keys,hip-hop,energetic,0.84,100,0.70,0.86,0.10
+72,Midnight Satin,Velvet Dusk,r&b,romantic,0.56,86,0.79,0.71,0.29
+73,Bossa Nights,Casa Sol,latin,relaxed,0.60,94,0.82,0.78,0.40
+74,Teeth and Nails,Shatter Kings,metal,aggressive,0.99,170,0.22,0.50,0.01
+75,Back Porch Sunset,Prairie Winds,country,nostalgic,0.50,88,0.65,0.62,0.76
+76,Acid Rain Festival,Skyfield,edm,euphoric,0.94,138,0.82,0.91,0.05
+77,Bones and Bark,Maeve Hollow,folk,sad,0.27,64,0.20,0.36,0.94
+78,Afterglow,Lumi Rose,pop,romantic,0.70,118,0.75,0.79,0.22
+79,Sunday Soul Ritual,Ember Shore,soul,uplifting,0.55,80,0.68,0.60,0.48
+80,Binary Sunrise,Solaris,electronic,uplifting,0.82,126,0.88,0.86,0.08
+81,Tokyo Bloom,Kira Sato,k-pop,happy,0.86,130,0.92,0.90,0.08
+82,Hanabi,Yuki & The Stars,k-pop,romantic,0.68,110,0.84,0.78,0.15
+83,Neon Seoul,Kira Sato,k-pop,energetic,0.90,135,0.88,0.92,0.06
+84,Monsoon Season,Priya Vaas,indie pop,chill,0.55,100,0.70,0.65,0.45
+85,Saffron Sky,Priya Vaas,r&b,romantic,0.58,88,0.78,0.68,0.35
+86,Swamp Holler,Bayou Kings,blues,melancholic,0.55,85,0.48,0.60,0.70
+87,Crossroads Midnight,Bayou Kings,blues,moody,0.50,88,0.42,0.55,0.75
+88,Delta Rain,Magnolia Roots,blues,sad,0.42,78,0.36,0.50,0.80
+89,Punk Rock Holiday,The Static Clash,punk,aggressive,0.91,160,0.55,0.72,0.12
+90,Three Chords and a Riot,The Static Clash,punk,intense,0.89,155,0.50,0.70,0.15
+91,Anarchy Summer,Buzzsaw Kids,punk,aggressive,0.93,162,0.48,0.68,0.10
+92,Bajo el Sol,Los Fuegos,reggae,chill,0.55,78,0.75,0.70,0.55
+93,One More Wave,Island Roots,reggae,happy,0.60,82,0.80,0.72,0.50
+94,Red Earth Rising,Island Roots,reggae,uplifting,0.58,80,0.78,0.68,0.48
+95,Static Frequency,Gray Circuit,alternative,moody,0.70,115,0.40,0.65,0.30
+96,Hollow Signal,Gray Circuit,alternative,sad,0.55,108,0.32,0.58,0.38
+97,Gravity Maps,Drift Engine,alternative,intense,0.80,125,0.38,0.70,0.25
+98,Worn Edges,Drift Engine,alternative,melancholic,0.50,98,0.30,0.55,0.45
+99,Moonlight Sonata Remix,Classix Lab,classical,chill,0.25,68,0.60,0.30,0.98
+100,Concerto in Neon,Classix Lab,classical,uplifting,0.40,88,0.72,0.35,0.96
+101,Jade Garden,Aria Chen,classical,relaxed,0.30,72,0.65,0.32,0.97
+102,Four Seasons Reboot,Classix Lab,classical,happy,0.55,110,0.80,0.40,0.93
+103,Wild Heart,Aurora Mesh,pop,energetic,0.85,126,0.88,0.88,0.10
+104,Summer Frequency,Indigo Parade,indie pop,happy,0.78,124,0.86,0.84,0.28
+105,Locked In,Cipher Keys,hip-hop,focused,0.78,95,0.64,0.82,0.12
+106,Copper Wire Feelings,Velvet Dusk,r&b,melancholic,0.48,84,0.45,0.60,0.40
+107,Cumbia Estrella,Casa Sol,latin,dance,0.86,102,0.88,0.92,0.14
+108,Rust and Fire,Shatter Kings,metal,aggressive,0.95,168,0.26,0.53,0.03
+109,Porch Guitar Stories,Prairie Winds,country,relaxed,0.45,80,0.68,0.56,0.82
+110,Laser Cathedral,Skyfield,edm,euphoric,0.96,144,0.83,0.93,0.03
+111,Whispering Pines,Maeve Hollow,folk,sad,0.24,60,0.18,0.35,0.96
+112,Tear-Stained Gold,Lumi Rose,pop,sad,0.64,113,0.29,0.73,0.17
+113,Smooth Operator Pt.2,Ember Shore,soul,romantic,0.50,82,0.70,0.62,0.46
+114,Phase Shift,Solaris,electronic,intense,0.88,135,0.72,0.85,0.06
+115,Flamingo Dusk,Aurora Mesh,pop,romantic,0.72,116,0.82,0.80,0.20
+116,Low Tide Groove,Static Leaf,lofi,chill,0.33,74,0.62,0.53,0.86
+117,Quartz and Copper,Orbit Bloom,ambient,chill,0.23,56,0.60,0.36,0.95
+118,Speakeasy Nights,Slow Stereo,jazz,romantic,0.45,94,0.76,0.64,0.86
+119,Ghost Frequencies,Neon Echo,synthwave,moody,0.74,104,0.44,0.72,0.26
+120,On The Grid,LoRoom,lofi,focused,0.40,78,0.58,0.57,0.81
+121,Bounce Back Season,Cipher Keys,hip-hop,energetic,0.87,102,0.76,0.89,0.08
+122,Honeymoon Phase,Velvet Dusk,r&b,romantic,0.60,86,0.83,0.74,0.26
+123,Reggaeton Fantasy,Casa Sol,latin,dance,0.92,110,0.90,0.95,0.09
+124,Nuclear Fist,Shatter Kings,metal,aggressive,0.97,175,0.20,0.48,0.02
+125,Firefly Hollow,Prairie Winds,country,nostalgic,0.54,86,0.67,0.63,0.74
+126,Strobe Horizon,Skyfield,edm,euphoric,0.98,148,0.86,0.96,0.02
+127,Faded Photograph,Maeve Hollow,folk,melancholic,0.29,66,0.25,0.41,0.92
+128,Neon Tears,Lumi Rose,pop,sad,0.66,115,0.31,0.75,0.16
+129,Soul Proof,Ember Shore,soul,uplifting,0.57,84,0.72,0.64,0.44
+130,Frequency 440,Solaris,electronic,chill,0.60,100,0.65,0.72,0.28
+131,Violet Hours,Iris Vega,pop,romantic,0.73,119,0.84,0.81,0.18
+132,Dusk Tape Deck,Static Leaf,lofi,nostalgic,0.35,72,0.64,0.53,0.84
+133,Shockwave Harvest,Voltline,rock,intense,0.88,146,0.44,0.67,0.12
+134,Driftwood Afternoon,Paper Lanterns,lofi,relaxed,0.31,69,0.59,0.49,0.91
+135,Redline,Max Pulse,pop,intense,0.95,140,0.74,0.92,0.04
+136,Infinite Canvas,Orbit Bloom,ambient,uplifting,0.30,62,0.70,0.40,0.93
+137,Miles at Midnight,Slow Stereo,jazz,moody,0.42,88,0.50,0.58,0.88
+138,Synthwave Crusade,Neon Echo,synthwave,energetic,0.84,115,0.58,0.80,0.18
+139,Midnight Manuscript,LoRoom,lofi,focused,0.37,76,0.56,0.54,0.83
+140,Golden Ratio,Indigo Parade,indie pop,uplifting,0.76,126,0.87,0.83,0.33
+141,Cipher Society,Cipher Keys,hip-hop,intense,0.89,99,0.62,0.85,0.11
+142,Rosewood and Rain,Velvet Dusk,r&b,sad,0.47,80,0.40,0.62,0.44
+143,Carnaval Beat,Casa Sol,latin,dance,0.91,114,0.93,0.97,0.08
+144,Void Crasher,Shatter Kings,metal,aggressive,0.96,170,0.24,0.51,0.03
+145,Harvest Moon Drive,Prairie Winds,country,nostalgic,0.51,87,0.64,0.61,0.77
+146,Singularity Drop,Skyfield,edm,euphoric,0.97,146,0.88,0.94,0.02
+147,River Stone Lullaby,Maeve Hollow,folk,sad,0.26,63,0.22,0.37,0.95
+148,Broken Highlights,Lumi Rose,pop,melancholic,0.63,111,0.34,0.71,0.21
+149,Rise Up Chorus,Ember Shore,soul,uplifting,0.59,86,0.74,0.66,0.42
+150,Tessellation,Solaris,electronic,focused,0.72,118,0.68,0.78,0.18
+151,Parallel Lives,Gray Circuit,alternative,moody,0.65,112,0.38,0.62,0.35
+152,Hurricane Season,Drift Engine,alternative,intense,0.82,128,0.42,0.72,0.22
+153,Ghost Town Revival,Buzzsaw Kids,punk,aggressive,0.90,158,0.45,0.66,0.13
+154,Mango Sunrise,Island Roots,reggae,happy,0.62,84,0.82,0.74,0.46
+155,Steel String Confession,Bayou Kings,blues,sad,0.48,82,0.38,0.52,0.78
+156,Hanami,Yuki & The Stars,k-pop,happy,0.84,128,0.90,0.88,0.10
+157,Prism Break,Kira Sato,k-pop,energetic,0.88,132,0.86,0.91,0.07
+158,Sitar Dreams,Priya Vaas,indie pop,chill,0.48,95,0.68,0.60,0.52
+159,Piano Bar Confession,Aria Chen,classical,romantic,0.35,75,0.68,0.33,0.96
+160,Andean Sunrise,Luna Libre,latin,uplifting,0.72,100,0.86,0.80,0.30
+161,Northern Exposure,Static Leaf,lofi,chill,0.34,73,0.61,0.52,0.87
+162,Cobalt Horizon,Orbit Bloom,ambient,uplifting,0.27,58,0.65,0.37,0.94
+163,Speakeasy Shuffle,Slow Stereo,jazz,happy,0.48,96,0.79,0.68,0.82
+164,Overdrive City,Neon Echo,synthwave,energetic,0.86,118,0.60,0.82,0.16
+165,Vapor Trail,Solaris,electronic,chill,0.55,98,0.62,0.70,0.22
+166,Blueprint,Aurora Mesh,pop,focused,0.70,120,0.72,0.76,0.24
+167,Loose Gravel Road,Prairie Winds,country,nostalgic,0.47,83,0.62,0.59,0.79
+168,Frequency Found,Skyfield,edm,uplifting,0.93,140,0.88,0.92,0.04
+169,Verdant Rain,Maeve Hollow,folk,relaxed,0.28,67,0.55,0.42,0.93
+170,Midnight Iron,Shatter Kings,metal,aggressive,0.94,166,0.28,0.50,0.04
