@@ -57,7 +57,7 @@ def check_score_floor(
     best_score = recommendations[0][1]
     if best_score < min_score:
         warnings.append(
-            f"Best match score is only {best_score:.2f} / 5.0. "
+            f"Best match score is only {best_score:.2f} / 7.0. "
             f"The requested genre or mood may not be well-represented in the catalog."
         )
         logger.warning(

@@ -1,5 +1,5 @@
 from typing import List, Dict, Tuple
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 import csv
 import logging
 
@@ -22,6 +22,8 @@ class Song:
     valence: float
     danceability: float
     acousticness: float
+    spotify_url: str = ""
+    preview_url: str = ""
 
 
 @dataclass
@@ -34,6 +36,8 @@ class UserProfile:
     favorite_mood: str
     target_energy: float
     acoustic_preference: float  # 0.0 = hates acoustic, 1.0 = loves acoustic
+    target_valence: float = 0.5
+    target_danceability: float = 0.5
 
 
 class Recommender:
@@ -50,6 +54,8 @@ class Recommender:
             "favorite_mood": user.favorite_mood,
             "target_energy": user.target_energy,
             "acoustic_preference": user.acoustic_preference,
+            "target_valence": user.target_valence,
+            "target_danceability": user.target_danceability,
         }
         song_dicts = [s.__dict__ for s in self.songs]
         results = recommend_songs(prefs, song_dicts, k=k)
@@ -79,6 +85,35 @@ class Recommender:
 # Loosely related (e.g. chill/focused) → +0.3.
 # No entry → +0.0.
 # ---------------------------------------------------------------------------
+# ---------------------------------------------------------------------------
+# Mood → audio feature hints.  Used as fallback targets when user_prefs
+# does not carry explicit target_valence / target_danceability values.
+# ---------------------------------------------------------------------------
+MOOD_AUDIO_HINTS: Dict[str, Tuple[float, float]] = {
+    # mood          (target_valence, target_danceability)
+    "happy":        (0.85, 0.65),
+    "dance":        (0.70, 0.90),
+    "euphoric":     (0.90, 0.75),
+    "uplifting":    (0.80, 0.60),
+    "energetic":    (0.70, 0.75),
+    "chill":        (0.55, 0.45),
+    "relaxed":      (0.60, 0.40),
+    "focused":      (0.50, 0.35),
+    "sad":          (0.20, 0.30),
+    "melancholic":  (0.25, 0.30),
+    "moody":        (0.30, 0.35),
+    "intense":      (0.50, 0.60),
+    "aggressive":   (0.40, 0.55),
+    "romantic":     (0.65, 0.50),
+    "nostalgic":    (0.45, 0.40),
+}
+
+
+def _mood_audio_hints(mood: str) -> Tuple[float, float]:
+    """Return (target_valence, target_danceability) inferred from mood name."""
+    return MOOD_AUDIO_HINTS.get(mood.lower(), (0.5, 0.5))
+
+
 MOOD_SIMILARITY: Dict[Tuple[str, str], float] = {
     ("sad",        "melancholic"): 0.5,  ("melancholic", "sad"):        0.5,
     ("intense",    "aggressive"):  0.5,  ("aggressive",  "intense"):    0.5,
@@ -93,18 +128,6 @@ MOOD_SIMILARITY: Dict[Tuple[str, str], float] = {
     ("moody",      "melancholic"): 0.4,  ("melancholic", "moody"):      0.4,
     ("moody",      "sad"):         0.3,  ("sad",         "moody"):      0.3,
 }
-
-# ---------------------------------------------------------------------------
-# Scoring weights
-# Genre match      : 0.0–2.0, scaled by continuous fit:
-#                    genre_bonus = 2.0 * (energy_sim + acoustic_sim) / 2
-#                    Full +2.0 only when both continuous sims are perfect (1.0).
-#                    Prevents genre alone from rescuing a poorly-fitting song.
-# Mood match       : 0.0–1.0 — exact match +1.0; partial via MOOD_SIMILARITY table
-# Energy sim       : 0.0–1.0 — 1.0 - abs(song_energy - target_energy)
-# Acousticness sim : 0.0–1.0 — 1.0 - abs(song_acousticness - acoustic_preference)
-# Max score        :  5.0
-# ---------------------------------------------------------------------------
 
 def load_songs(csv_path: str) -> List[Dict]:
     """Parse a CSV file of songs and return a list of dicts with typed numeric fields."""
@@ -124,63 +147,71 @@ def load_songs(csv_path: str) -> List[Dict]:
                 "valence":      float(row["valence"]),
                 "danceability": float(row["danceability"]),
                 "acousticness": float(row["acousticness"]),
+                "spotify_url":  row.get("spotify_url", ""),
+                "preview_url":  row.get("preview_url", ""),
             })
     return songs
 
 
 def score_song(song: Dict, user_prefs: Dict) -> Tuple[float, List[str]]:
-    """Score one song against user preferences (max 5.0) and return (score, per-dimension reasons)."""
-    score = 0.0
+    """Score one song against user preferences (max 7.0) and return (score, per-dimension reasons)."""
     reasons = []
 
-    # Compute continuous similarities first — required for the scaled genre bonus.
     energy_sim = round(1.0 - abs(song["energy"] - user_prefs["target_energy"]), 2)
     acoustic_sim = round(1.0 - abs(song["acousticness"] - user_prefs["acoustic_preference"]), 2)
 
-    # Genre match — bonus scales with continuous fit so a genre hit can't rescue
-    # a song that's far off on energy and acousticness.
-    # genre_bonus = 2.0 * average(energy_sim, acoustic_sim)  →  range [0.0, 2.0]
-    continuous_avg = (energy_sim + acoustic_sim) / 2.0
-    if song["genre"] == user_prefs["favorite_genre"]:
-        genre_bonus = round(2.0 * continuous_avg, 2)
-        score += genre_bonus
-        reasons.append(
-            f"genre match: {song['genre']} (+{genre_bonus:.2f}"
-            f", scaled from max 2.0 by continuous avg {continuous_avg:.2f})"
-        )
+    # valence and danceability: fall back to mood-derived hints when not explicit
+    _tv_hint, _td_hint = _mood_audio_hints(user_prefs.get("favorite_mood", ""))
+    target_valence = user_prefs.get("target_valence", _tv_hint)
+    target_danceability = user_prefs.get("target_danceability", _td_hint)
+    valence_sim = round(1.0 - abs(song["valence"] - target_valence), 2)
+    dance_sim = round(1.0 - abs(song["danceability"] - target_danceability), 2)
+
+    genre_match = song["genre"] == user_prefs["favorite_genre"]
+    if genre_match:
+        reasons.append(f"genre match: {song['genre']} (+2.0)")
     else:
         reasons.append(f"genre: {song['genre']} != {user_prefs['favorite_genre']} (+0.0)")
 
-    # Mood match — exact +1.0; partial credit for related moods via MOOD_SIMILARITY
     if song["mood"] == user_prefs["favorite_mood"]:
-        mood_score = 1.0
+        mood_sim = 1.0
         reasons.append(f"mood match: {song['mood']} (+1.0)")
     else:
-        mood_score = MOOD_SIMILARITY.get((user_prefs["favorite_mood"], song["mood"]), 0.0)
-        if mood_score > 0:
+        mood_sim = MOOD_SIMILARITY.get((user_prefs["favorite_mood"], song["mood"]), 0.0)
+        if mood_sim > 0:
             reasons.append(
                 f"mood partial: {song['mood']} ~ {user_prefs['favorite_mood']}"
-                f" (+{mood_score:.1f})"
+                f" (+{mood_sim:.1f})"
             )
         else:
             reasons.append(f"mood: {song['mood']} != {user_prefs['favorite_mood']} (+0.0)")
-    score += mood_score
 
-    # Energy similarity
-    score += energy_sim
     energy_label = "spot on" if energy_sim >= 0.9 else "close" if energy_sim >= 0.7 else "fair" if energy_sim >= 0.5 else "far off"
     reasons.append(
         f"energy similarity: +{energy_sim:.2f}"
         f"  [song {song['energy']} | target {user_prefs['target_energy']}]  -- {energy_label}"
     )
 
-    # Acousticness similarity
-    score += acoustic_sim
     acoustic_label = "spot on" if acoustic_sim >= 0.85 else "close" if acoustic_sim >= 0.65 else "fair" if acoustic_sim >= 0.5 else "far off"
     reasons.append(
         f"acousticness similarity: +{acoustic_sim:.2f}"
         f"  [song {song['acousticness']} | target {user_prefs['acoustic_preference']}]  -- {acoustic_label}"
     )
+
+    valence_label = "spot on" if valence_sim >= 0.9 else "close" if valence_sim >= 0.7 else "fair" if valence_sim >= 0.5 else "far off"
+    reasons.append(
+        f"valence similarity: +{valence_sim:.2f}"
+        f"  [song {song['valence']} | target {target_valence:.2f}]  -- {valence_label}"
+    )
+
+    dance_label = "spot on" if dance_sim >= 0.9 else "close" if dance_sim >= 0.7 else "fair" if dance_sim >= 0.5 else "far off"
+    reasons.append(
+        f"danceability similarity: +{dance_sim:.2f}"
+        f"  [song {song['danceability']} | target {target_danceability:.2f}]  -- {dance_label}"
+    )
+
+    # Weights: genre=2.0 (2x), mood/energy/acoustic/valence/dance=1.0 each. Max score=7.0.
+    score = (2.0 if genre_match else 0.0) + mood_sim + energy_sim + acoustic_sim + valence_sim + dance_sim
 
     return round(score, 3), reasons
 

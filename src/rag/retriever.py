@@ -61,6 +61,8 @@ def retrieve(query: str, k: int = 20) -> List[Dict]:
             "valence":      float(meta["valence"]),
             "danceability": float(meta["danceability"]),
             "acousticness": float(meta["acousticness"]),
+            "spotify_url":  meta.get("spotify_url", ""),
+            "preview_url":  meta.get("preview_url", ""),
         })
 
     logger.debug("RAG retrieved %d songs for query: %r", len(songs), query[:80])

@@ -13,7 +13,7 @@ KNOWN_MOODS = {
 KNOWN_GENRES = {
     "pop", "lofi", "rock", "ambient", "jazz", "synthwave", "indie pop",
     "hip-hop", "r&b", "latin", "metal", "country", "edm", "folk",
-    "soul", "electronic",
+    "soul", "electronic", "indie", "classical",
 }
 
 
@@ -67,7 +67,7 @@ def validate_user_prefs(prefs: dict) -> ValidationResult:
     elif genre.lower() not in KNOWN_GENRES:
         warnings.append(
             f"Genre '{genre}' has no songs in the catalog. "
-            f"Showing best matches by sound profile only (max score ~3.0 / 5.0)."
+            f"Showing best matches by sound profile only (max score ~5.0 / 7.0)."
         )
 
     result = ValidationResult(ok=len(errors) == 0, errors=errors, warnings=warnings)

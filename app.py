@@ -1,14 +1,11 @@
 """Phantom Melody v2.0 -- Streamlit retro-audio UI"""
 
 import os
-import sys
 from pathlib import Path
 
 import streamlit as st
 
-# -- path setup ----------------------------------------------------------------
 ROOT = Path(__file__).parent
-sys.path.insert(0, str(ROOT / "src"))
 
 # -- page config (must be the very first Streamlit call) ----------------------
 st.set_page_config(
@@ -45,7 +42,7 @@ GENRE_COLORS: dict = {
 
 ALL_GENRES = [
     "pop", "rock", "lofi", "hip-hop", "jazz", "soul", "folk",
-    "electronic", "ambient", "indie", "metal", "r&b",
+    "electronic", "ambient", "indie", "indie pop", "metal", "r&b",
     "synthwave", "edm", "latin", "country", "classical",
 ]
 
@@ -61,7 +58,7 @@ PRESETS: dict = {
         "target_energy": 0.90, "acoustic_preference": 0.10,
     },
     "CHILL LOFI": {
-        "favorite_genre": "lofi", "favorite_mood": "chill",
+        "favorite_genre": "hip-hop", "favorite_mood": "chill",
         "target_energy": 0.35, "acoustic_preference": 0.80,
     },
     "INTENSE ROCK": {
@@ -69,11 +66,11 @@ PRESETS: dict = {
         "target_energy": 0.92, "acoustic_preference": 0.05,
     },
     "MOODY SOUL": {
-        "favorite_genre": "soul", "favorite_mood": "melancholic",
+        "favorite_genre": "r&b", "favorite_mood": "sad",
         "target_energy": 0.44, "acoustic_preference": 0.55,
     },
     "FOCUS FLOW": {
-        "favorite_genre": "lofi", "favorite_mood": "focused",
+        "favorite_genre": "pop", "favorite_mood": "chill",
         "target_energy": 0.40, "acoustic_preference": 0.78,
     },
 }
@@ -545,10 +542,10 @@ def _render_card(rank: int, song: dict, score: float, reasons: list) -> None:
     genre = song.get("genre", "").lower()
     mood  = song.get("mood",  "").lower()
     bg, fg = GENRE_COLORS.get(genre, ("#3a3a3a", "#f0e8d0"))
-    pct    = (score / 5.0) * 100
+    pct    = (score / 7.0) * 100
     score_color = (
-        "#4a8b7f" if score >= 4.0 else
-        "#b03a2e" if score >= 2.8 else
+        "#4a8b7f" if score >= 5.6 else
+        "#b03a2e" if score >= 3.9 else
         "#8a2d22"
     )
 
@@ -559,6 +556,15 @@ def _render_card(rank: int, song: dict, score: float, reasons: list) -> None:
     energy_pct   = int(song.get("energy", 0) * 100)
     acoustic_pct = int(song.get("acousticness", 0) * 100)
     tempo        = int(song.get("tempo_bpm", 0))
+
+    spotify_url = song.get("spotify_url", "")
+    spotify_link = (
+        f'<a href="{spotify_url}" target="_blank" rel="noopener noreferrer" '
+        f'style="font-family:\'Courier New\',Courier,monospace;font-size:0.65rem;'
+        f'color:#1DB954;text-decoration:none;border:1px solid #1DB954;'
+        f'padding:0.1rem 0.4rem;white-space:nowrap;">&#9654; SPOTIFY</a>'
+        if spotify_url else ""
+    )
 
     st.markdown(
         f"""
@@ -573,7 +579,7 @@ def _render_card(rank: int, song: dict, score: float, reasons: list) -> None:
     </div>
     <div style="text-align:right;flex-shrink:0;margin-left:.75rem;">
       <span class="score-num" style="color:{score_color};">{score:.2f}</span>
-      <span class="score-denom">&thinsp;/&thinsp;5.0</span>
+      <span class="score-denom">&thinsp;/&thinsp;7.0</span>
     </div>
   </div>
 
@@ -583,6 +589,7 @@ def _render_card(rank: int, song: dict, score: float, reasons: list) -> None:
     <span class="chip">[NRG]&thinsp;{energy_pct}%</span>
     <span class="chip">[ACU]&thinsp;{acoustic_pct}%</span>
     <span class="chip">[BPM]&thinsp;{tempo}</span>
+    {spotify_link}
   </div>
 
   <div class="bar-track">
@@ -905,7 +912,7 @@ if run_clicked:
     }
 
     try:
-        from recommender import load_songs, recommend_songs
+        from src.recommender import load_songs, recommend_songs
         songs = load_songs(CSV_PATH)
     except Exception as exc:
         st.error(f"Could not load songs: {exc}")
@@ -928,7 +935,7 @@ if run_clicked:
         else:
             with st.spinner("Claude is thinking..."):
                 try:
-                    from agent.orchestrator import run as run_agent
+                    from src.agent.orchestrator import run as run_agent
                     result = run_agent(user_prefs, songs, k=num_recs)
                 except Exception as exc:
                     result = {
@@ -942,8 +949,11 @@ if run_clicked:
             st.session_state.last_warnings  = result.get("warnings", [])
             st.session_state.agent_response = result.get("agent_response")
 
-            with st.spinner("Generating recommendation cards..."):
-                st.session_state.results = recommend_songs(user_prefs, songs, k=num_recs)
+            recs = result.get("recommendations") or []
+            if recs:
+                st.session_state.results = [
+                    (r["song"], r["score"], r["reasons"]) for r in recs
+                ]
 
 
 # ==============================================================================
@@ -1006,9 +1016,9 @@ with tab_output:
             st.markdown('<div class="sec-label">// READOUT //</div>', unsafe_allow_html=True)
             m1, m2, m3, m4 = st.columns(4)
             with m1:
-                st.metric("Top Score",   f"{top_score:.2f} / 5")
+                st.metric("Top Score",   f"{top_score:.2f} / 7")
             with m2:
-                st.metric("Avg Score",   f"{avg_score:.2f} / 5")
+                st.metric("Avg Score",   f"{avg_score:.2f} / 7")
             with m3:
                 st.metric("Genre Match", "YES" if genre_hit else "NO")
             with m4:
@@ -1071,8 +1081,10 @@ with tab_about:
     mood_match     0.0 - 1.0 pts
     energy_sim     0.0 - 1.0 pts
     acoustic_sim   0.0 - 1.0 pts
+    valence_sim    0.0 - 1.0 pts
+    dance_sim      0.0 - 1.0 pts
     --------------------------------
-    max score      5.0 pts
+    max score      7.0 pts
   </div>
 </div>
 

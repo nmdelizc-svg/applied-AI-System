@@ -3,14 +3,10 @@ Single-turn entry point: validates input, runs the agent, returns structured out
 """
 import json
 import logging
-import os
-import sys
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-
-from guardrails.input_validator import validate_user_prefs
-from agent.tools import TOOL_SCHEMAS, TOOL_DISPATCH, set_songs
-from agent.agent import run_agent_turn
+from src.guardrails.input_validator import validate_user_prefs
+from src.agent.tools import TOOL_SCHEMAS, TOOL_DISPATCH, set_songs
+from src.agent.agent import run_agent_turn
 
 logger = logging.getLogger(__name__)
 
@@ -35,6 +31,36 @@ def _prefs_to_query(prefs: dict) -> str:
     elif acoustic <= 0.2:
         parts.append("electric non-acoustic")
     return " ".join(parts)
+
+
+def _extract_guardrails_recommendations(messages: list) -> list | None:
+    """Scan message history for the apply_guardrails tool_result and return its recommendations."""
+    # Map tool_use_id → tool_name from assistant messages
+    tool_id_to_name: dict = {}
+    for msg in messages:
+        if msg.get("role") == "assistant":
+            for block in msg.get("content", []):
+                if hasattr(block, "type") and block.type == "tool_use":
+                    tool_id_to_name[block.id] = block.name
+
+    # Find the tool_result whose id maps to apply_guardrails
+    for msg in messages:
+        if msg.get("role") == "user":
+            content = msg.get("content", [])
+            if not isinstance(content, list):
+                continue
+            for block in content:
+                if not (isinstance(block, dict) and block.get("type") == "tool_result"):
+                    continue
+                tid = block.get("tool_use_id", "")
+                if tool_id_to_name.get(tid) != "apply_guardrails":
+                    continue
+                try:
+                    guard_out = json.loads(block["content"])
+                    return guard_out.get("recommendations")
+                except Exception:
+                    pass
+    return None
 
 
 def run(user_prefs: dict, songs: list, k: int = 5) -> dict:
@@ -72,7 +98,6 @@ def run(user_prefs: dict, songs: list, k: int = 5) -> dict:
             "recommendations": None,
         }
 
-    # Make songs available to the tool functions
     set_songs(songs)
 
     query = _prefs_to_query(user_prefs)
@@ -86,7 +111,7 @@ def run(user_prefs: dict, songs: list, k: int = 5) -> dict:
     )
 
     try:
-        agent_response = run_agent_turn(
+        agent_response, messages = run_agent_turn(
             user_message=user_message,
             tool_schemas=TOOL_SCHEMAS,
             tool_dispatch=TOOL_DISPATCH,
@@ -110,10 +135,14 @@ def run(user_prefs: dict, songs: list, k: int = 5) -> dict:
             "recommendations": None,
         }
 
+    recommendations = _extract_guardrails_recommendations(messages)
+    logger.info("Orchestrator: extracted %d recommendations from message history",
+                len(recommendations) if recommendations else 0)
+
     return {
         "ok": True,
         "errors": [],
         "warnings": validation.warnings,
         "agent_response": agent_response,
-        "recommendations": None,
+        "recommendations": recommendations,
     }

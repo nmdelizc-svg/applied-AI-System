@@ -1,171 +1,601 @@
-id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness
-1,Sunrise City,Neon Echo,pop,happy,0.82,118,0.84,0.79,0.18
-2,Midnight Coding,LoRoom,lofi,chill,0.42,78,0.56,0.62,0.71
-3,Storm Runner,Voltline,rock,intense,0.91,152,0.48,0.66,0.10
-4,Library Rain,Paper Lanterns,lofi,chill,0.35,72,0.60,0.58,0.86
-5,Gym Hero,Max Pulse,pop,intense,0.93,132,0.77,0.88,0.05
-6,Spacewalk Thoughts,Orbit Bloom,ambient,chill,0.28,60,0.65,0.41,0.92
-7,Coffee Shop Stories,Slow Stereo,jazz,relaxed,0.37,90,0.71,0.54,0.89
-8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22
-9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78
-10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35
-11,Obsessed,Cipher Keys,hip-hop,energetic,0.85,95,0.72,0.88,0.08
-12,Golden Hour Feeling,Velvet Dusk,r&b,romantic,0.55,88,0.76,0.70,0.30
-13,Fuego Lento,Casa Sol,latin,dance,0.87,104,0.89,0.94,0.12
-14,Iron Bloom,Shatter Kings,metal,aggressive,0.97,168,0.30,0.55,0.03
-15,Old Dirt Road,Prairie Winds,country,nostalgic,0.52,86,0.63,0.60,0.75
-16,Elevation Drop,Skyfield,edm,euphoric,0.96,140,0.85,0.92,0.04
-17,Soft Ruins,Maeve Hollow,folk,sad,0.30,68,0.28,0.42,0.91
-18,Crying in the Club,Lumi Rose,pop,sad,0.68,116,0.32,0.76,0.15
-19,Waves of Regret,Ember Shore,soul,melancholic,0.44,76,0.38,0.52,0.55
-20,Break of Dawn,Solaris,electronic,uplifting,0.80,128,0.88,0.86,0.07
-21,Neon Butterfly,Iris Vega,pop,happy,0.79,120,0.88,0.83,0.12
-22,Caffeine Dreams,LoRoom,lofi,chill,0.38,74,0.61,0.57,0.80
-23,Thunder Protocol,Voltline,rock,intense,0.89,148,0.42,0.64,0.11
-24,Windowsill Daydream,Paper Lanterns,lofi,relaxed,0.30,68,0.64,0.48,0.90
-25,Pulse Check,Max Pulse,pop,energetic,0.91,134,0.80,0.90,0.06
-26,Cosmic Drift,Orbit Bloom,ambient,chill,0.22,55,0.58,0.35,0.96
-27,Blue Vinyl Morning,Slow Stereo,jazz,relaxed,0.40,88,0.74,0.58,0.87
-28,Retrograde,Neon Echo,synthwave,moody,0.78,108,0.44,0.76,0.20
-29,Deep Work Mode,LoRoom,lofi,focused,0.36,82,0.57,0.55,0.82
-30,City Lights After Dark,Indigo Parade,indie pop,happy,0.74,126,0.85,0.80,0.38
-31,Run It Up,Cipher Keys,hip-hop,energetic,0.88,98,0.78,0.91,0.07
-32,Velvet Touch,Velvet Dusk,r&b,romantic,0.58,84,0.80,0.72,0.28
-33,Salsa Negra,Casa Sol,latin,dance,0.90,108,0.92,0.96,0.10
-34,Blood and Iron,Shatter Kings,metal,aggressive,0.98,172,0.25,0.52,0.02
-35,Lonesome Highway,Prairie Winds,country,nostalgic,0.48,84,0.60,0.58,0.78
-36,Voltage Rush,Skyfield,edm,euphoric,0.95,142,0.87,0.94,0.03
-37,Empty Spaces,Maeve Hollow,folk,sad,0.28,65,0.24,0.40,0.93
-38,Mascara Running,Lumi Rose,pop,sad,0.65,114,0.30,0.74,0.18
-39,Last November,Ember Shore,soul,melancholic,0.42,74,0.35,0.50,0.58
-40,Hyperion,Solaris,electronic,uplifting,0.83,130,0.86,0.88,0.06
-41,Tangerine Skies,Aurora Mesh,pop,happy,0.77,122,0.90,0.84,0.14
-42,Study Hall 3AM,Static Leaf,lofi,focused,0.34,76,0.60,0.52,0.85
-43,Aftershock,Voltline,rock,aggressive,0.93,156,0.40,0.68,0.08
-44,Autumn Study,Paper Lanterns,lofi,chill,0.33,70,0.58,0.51,0.89
-45,Headrush,Max Pulse,pop,energetic,0.92,138,0.78,0.91,0.05
-46,Event Horizon,Orbit Bloom,ambient,moody,0.20,52,0.40,0.30,0.97
-47,Smoke and Satin,Slow Stereo,jazz,romantic,0.44,92,0.78,0.62,0.84
-48,Chrome Highways,Neon Echo,synthwave,moody,0.82,112,0.46,0.78,0.19
-49,Zone In,LoRoom,lofi,focused,0.38,80,0.62,0.58,0.79
-50,Pink Lemonade Summer,Indigo Parade,indie pop,happy,0.80,128,0.89,0.85,0.32
-51,Crowned,Cipher Keys,hip-hop,energetic,0.86,96,0.74,0.87,0.09
-52,Slow Burn,Velvet Dusk,r&b,romantic,0.52,82,0.77,0.68,0.32
-53,Mambo Nights,Casa Sol,latin,dance,0.88,106,0.91,0.93,0.11
-54,Ruin Everything,Shatter Kings,metal,aggressive,0.96,165,0.28,0.54,0.04
-55,Wildflower Fields,Prairie Winds,country,happy,0.60,90,0.72,0.65,0.72
-56,Circuit Breaker,Skyfield,edm,euphoric,0.97,145,0.84,0.95,0.02
-57,Weathered Pages,Maeve Hollow,folk,melancholic,0.26,62,0.22,0.38,0.95
-58,Glass Hearts,Lumi Rose,pop,sad,0.62,112,0.28,0.72,0.20
-59,Harbor Lights,Ember Shore,soul,nostalgic,0.46,78,0.55,0.54,0.52
-60,Stardust Protocol,Solaris,electronic,uplifting,0.85,132,0.90,0.87,0.05
-61,Better Days Ahead,Aurora Mesh,pop,uplifting,0.75,118,0.88,0.82,0.16
-62,Amber Dust,Static Leaf,lofi,chill,0.36,72,0.63,0.54,0.83
-63,Earthquake Season,Voltline,rock,intense,0.91,150,0.38,0.65,0.09
-64,Rain on Glass,Paper Lanterns,lofi,relaxed,0.32,70,0.55,0.50,0.88
-65,Sprint Mode,Max Pulse,pop,intense,0.94,136,0.75,0.89,0.04
-66,Nebula Drift,Orbit Bloom,ambient,chill,0.25,58,0.62,0.38,0.94
-67,Late Night Quartet,Slow Stereo,jazz,chill,0.38,85,0.72,0.56,0.91
-68,Digital Ghost,Neon Echo,synthwave,moody,0.76,106,0.42,0.74,0.24
-69,Flow State,LoRoom,lofi,focused,0.39,82,0.60,0.59,0.80
-70,Glitter and Gum,Indigo Parade,indie pop,happy,0.72,122,0.87,0.81,0.36
-71,Street Sermon,Cipher Keys,hip-hop,energetic,0.84,100,0.70,0.86,0.10
-72,Midnight Satin,Velvet Dusk,r&b,romantic,0.56,86,0.79,0.71,0.29
-73,Bossa Nights,Casa Sol,latin,relaxed,0.60,94,0.82,0.78,0.40
-74,Teeth and Nails,Shatter Kings,metal,aggressive,0.99,170,0.22,0.50,0.01
-75,Back Porch Sunset,Prairie Winds,country,nostalgic,0.50,88,0.65,0.62,0.76
-76,Acid Rain Festival,Skyfield,edm,euphoric,0.94,138,0.82,0.91,0.05
-77,Bones and Bark,Maeve Hollow,folk,sad,0.27,64,0.20,0.36,0.94
-78,Afterglow,Lumi Rose,pop,romantic,0.70,118,0.75,0.79,0.22
-79,Sunday Soul Ritual,Ember Shore,soul,uplifting,0.55,80,0.68,0.60,0.48
-80,Binary Sunrise,Solaris,electronic,uplifting,0.82,126,0.88,0.86,0.08
-81,Tokyo Bloom,Kira Sato,k-pop,happy,0.86,130,0.92,0.90,0.08
-82,Hanabi,Yuki & The Stars,k-pop,romantic,0.68,110,0.84,0.78,0.15
-83,Neon Seoul,Kira Sato,k-pop,energetic,0.90,135,0.88,0.92,0.06
-84,Monsoon Season,Priya Vaas,indie pop,chill,0.55,100,0.70,0.65,0.45
-85,Saffron Sky,Priya Vaas,r&b,romantic,0.58,88,0.78,0.68,0.35
-86,Swamp Holler,Bayou Kings,blues,melancholic,0.55,85,0.48,0.60,0.70
-87,Crossroads Midnight,Bayou Kings,blues,moody,0.50,88,0.42,0.55,0.75
-88,Delta Rain,Magnolia Roots,blues,sad,0.42,78,0.36,0.50,0.80
-89,Punk Rock Holiday,The Static Clash,punk,aggressive,0.91,160,0.55,0.72,0.12
-90,Three Chords and a Riot,The Static Clash,punk,intense,0.89,155,0.50,0.70,0.15
-91,Anarchy Summer,Buzzsaw Kids,punk,aggressive,0.93,162,0.48,0.68,0.10
-92,Bajo el Sol,Los Fuegos,reggae,chill,0.55,78,0.75,0.70,0.55
-93,One More Wave,Island Roots,reggae,happy,0.60,82,0.80,0.72,0.50
-94,Red Earth Rising,Island Roots,reggae,uplifting,0.58,80,0.78,0.68,0.48
-95,Static Frequency,Gray Circuit,alternative,moody,0.70,115,0.40,0.65,0.30
-96,Hollow Signal,Gray Circuit,alternative,sad,0.55,108,0.32,0.58,0.38
-97,Gravity Maps,Drift Engine,alternative,intense,0.80,125,0.38,0.70,0.25
-98,Worn Edges,Drift Engine,alternative,melancholic,0.50,98,0.30,0.55,0.45
-99,Moonlight Sonata Remix,Classix Lab,classical,chill,0.25,68,0.60,0.30,0.98
-100,Concerto in Neon,Classix Lab,classical,uplifting,0.40,88,0.72,0.35,0.96
-101,Jade Garden,Aria Chen,classical,relaxed,0.30,72,0.65,0.32,0.97
-102,Four Seasons Reboot,Classix Lab,classical,happy,0.55,110,0.80,0.40,0.93
-103,Wild Heart,Aurora Mesh,pop,energetic,0.85,126,0.88,0.88,0.10
-104,Summer Frequency,Indigo Parade,indie pop,happy,0.78,124,0.86,0.84,0.28
-105,Locked In,Cipher Keys,hip-hop,focused,0.78,95,0.64,0.82,0.12
-106,Copper Wire Feelings,Velvet Dusk,r&b,melancholic,0.48,84,0.45,0.60,0.40
-107,Cumbia Estrella,Casa Sol,latin,dance,0.86,102,0.88,0.92,0.14
-108,Rust and Fire,Shatter Kings,metal,aggressive,0.95,168,0.26,0.53,0.03
-109,Porch Guitar Stories,Prairie Winds,country,relaxed,0.45,80,0.68,0.56,0.82
-110,Laser Cathedral,Skyfield,edm,euphoric,0.96,144,0.83,0.93,0.03
-111,Whispering Pines,Maeve Hollow,folk,sad,0.24,60,0.18,0.35,0.96
-112,Tear-Stained Gold,Lumi Rose,pop,sad,0.64,113,0.29,0.73,0.17
-113,Smooth Operator Pt.2,Ember Shore,soul,romantic,0.50,82,0.70,0.62,0.46
-114,Phase Shift,Solaris,electronic,intense,0.88,135,0.72,0.85,0.06
-115,Flamingo Dusk,Aurora Mesh,pop,romantic,0.72,116,0.82,0.80,0.20
-116,Low Tide Groove,Static Leaf,lofi,chill,0.33,74,0.62,0.53,0.86
-117,Quartz and Copper,Orbit Bloom,ambient,chill,0.23,56,0.60,0.36,0.95
-118,Speakeasy Nights,Slow Stereo,jazz,romantic,0.45,94,0.76,0.64,0.86
-119,Ghost Frequencies,Neon Echo,synthwave,moody,0.74,104,0.44,0.72,0.26
-120,On The Grid,LoRoom,lofi,focused,0.40,78,0.58,0.57,0.81
-121,Bounce Back Season,Cipher Keys,hip-hop,energetic,0.87,102,0.76,0.89,0.08
-122,Honeymoon Phase,Velvet Dusk,r&b,romantic,0.60,86,0.83,0.74,0.26
-123,Reggaeton Fantasy,Casa Sol,latin,dance,0.92,110,0.90,0.95,0.09
-124,Nuclear Fist,Shatter Kings,metal,aggressive,0.97,175,0.20,0.48,0.02
-125,Firefly Hollow,Prairie Winds,country,nostalgic,0.54,86,0.67,0.63,0.74
-126,Strobe Horizon,Skyfield,edm,euphoric,0.98,148,0.86,0.96,0.02
-127,Faded Photograph,Maeve Hollow,folk,melancholic,0.29,66,0.25,0.41,0.92
-128,Neon Tears,Lumi Rose,pop,sad,0.66,115,0.31,0.75,0.16
-129,Soul Proof,Ember Shore,soul,uplifting,0.57,84,0.72,0.64,0.44
-130,Frequency 440,Solaris,electronic,chill,0.60,100,0.65,0.72,0.28
-131,Violet Hours,Iris Vega,pop,romantic,0.73,119,0.84,0.81,0.18
-132,Dusk Tape Deck,Static Leaf,lofi,nostalgic,0.35,72,0.64,0.53,0.84
-133,Shockwave Harvest,Voltline,rock,intense,0.88,146,0.44,0.67,0.12
-134,Driftwood Afternoon,Paper Lanterns,lofi,relaxed,0.31,69,0.59,0.49,0.91
-135,Redline,Max Pulse,pop,intense,0.95,140,0.74,0.92,0.04
-136,Infinite Canvas,Orbit Bloom,ambient,uplifting,0.30,62,0.70,0.40,0.93
-137,Miles at Midnight,Slow Stereo,jazz,moody,0.42,88,0.50,0.58,0.88
-138,Synthwave Crusade,Neon Echo,synthwave,energetic,0.84,115,0.58,0.80,0.18
-139,Midnight Manuscript,LoRoom,lofi,focused,0.37,76,0.56,0.54,0.83
-140,Golden Ratio,Indigo Parade,indie pop,uplifting,0.76,126,0.87,0.83,0.33
-141,Cipher Society,Cipher Keys,hip-hop,intense,0.89,99,0.62,0.85,0.11
-142,Rosewood and Rain,Velvet Dusk,r&b,sad,0.47,80,0.40,0.62,0.44
-143,Carnaval Beat,Casa Sol,latin,dance,0.91,114,0.93,0.97,0.08
-144,Void Crasher,Shatter Kings,metal,aggressive,0.96,170,0.24,0.51,0.03
-145,Harvest Moon Drive,Prairie Winds,country,nostalgic,0.51,87,0.64,0.61,0.77
-146,Singularity Drop,Skyfield,edm,euphoric,0.97,146,0.88,0.94,0.02
-147,River Stone Lullaby,Maeve Hollow,folk,sad,0.26,63,0.22,0.37,0.95
-148,Broken Highlights,Lumi Rose,pop,melancholic,0.63,111,0.34,0.71,0.21
-149,Rise Up Chorus,Ember Shore,soul,uplifting,0.59,86,0.74,0.66,0.42
-150,Tessellation,Solaris,electronic,focused,0.72,118,0.68,0.78,0.18
-151,Parallel Lives,Gray Circuit,alternative,moody,0.65,112,0.38,0.62,0.35
-152,Hurricane Season,Drift Engine,alternative,intense,0.82,128,0.42,0.72,0.22
-153,Ghost Town Revival,Buzzsaw Kids,punk,aggressive,0.90,158,0.45,0.66,0.13
-154,Mango Sunrise,Island Roots,reggae,happy,0.62,84,0.82,0.74,0.46
-155,Steel String Confession,Bayou Kings,blues,sad,0.48,82,0.38,0.52,0.78
-156,Hanami,Yuki & The Stars,k-pop,happy,0.84,128,0.90,0.88,0.10
-157,Prism Break,Kira Sato,k-pop,energetic,0.88,132,0.86,0.91,0.07
-158,Sitar Dreams,Priya Vaas,indie pop,chill,0.48,95,0.68,0.60,0.52
-159,Piano Bar Confession,Aria Chen,classical,romantic,0.35,75,0.68,0.33,0.96
-160,Andean Sunrise,Luna Libre,latin,uplifting,0.72,100,0.86,0.80,0.30
-161,Northern Exposure,Static Leaf,lofi,chill,0.34,73,0.61,0.52,0.87
-162,Cobalt Horizon,Orbit Bloom,ambient,uplifting,0.27,58,0.65,0.37,0.94
-163,Speakeasy Shuffle,Slow Stereo,jazz,happy,0.48,96,0.79,0.68,0.82
-164,Overdrive City,Neon Echo,synthwave,energetic,0.86,118,0.60,0.82,0.16
-165,Vapor Trail,Solaris,electronic,chill,0.55,98,0.62,0.70,0.22
-166,Blueprint,Aurora Mesh,pop,focused,0.70,120,0.72,0.76,0.24
-167,Loose Gravel Road,Prairie Winds,country,nostalgic,0.47,83,0.62,0.59,0.79
-168,Frequency Found,Skyfield,edm,uplifting,0.93,140,0.88,0.92,0.04
-169,Verdant Rain,Maeve Hollow,folk,relaxed,0.28,67,0.55,0.42,0.93
-170,Midnight Iron,Shatter Kings,metal,aggressive,0.94,166,0.28,0.50,0.04
+id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness,spotify_url,preview_url
+1,I Don't Care (with Justin Bieber) - Loud Luxury Remix,Ed Sheeran,pop,energetic,0.92,122.0,0.52,0.75,0.1,https://open.spotify.com/track/6f807x0ima9a1j3VPbc7VN,
+2,Life Is Good (feat. Drake),Future,hip-hop,chill,0.61,142.0,0.51,0.68,0.07,https://open.spotify.com/track/5yY9lUy8nbvjM1Uyo1Uqoc,
+3,Paradise City,Guns N' Roses,rock,energetic,0.95,100.3,0.47,0.27,0.02,https://open.spotify.com/track/3YBZIN3rekqsKxbJc9FZko,
+4,Silverskin,Sam Feldt,latin,chill,0.52,96.0,0.76,0.75,0.22,https://open.spotify.com/track/2DMqiPZ8uLE2AtwHLInHOI,
+5,FML,Arizona Zervas,r&b,chill,0.57,100.1,0.62,0.82,0.11,https://open.spotify.com/track/6lruHh1jF7ezgbLv72xYmf,
+6,"Disease - KATFYR ""Tokyo Bound"" Remix",Naeleck,edm,aggressive,0.93,128.0,0.11,0.68,0.0,https://open.spotify.com/track/366S9c0rQtvrkclcCSRNmB,
+7,Memories - Dillon Francis Remix,Maroon 5,pop,energetic,0.81,100.0,0.69,0.73,0.07,https://open.spotify.com/track/0r7CVbZTWZgbTCYdfa2P31,
+8,The Box,Roddy Ricch,hip-hop,chill,0.59,117.0,0.64,0.9,0.1,https://open.spotify.com/track/0nbXyq5TXYPCO7pr3N8S4I,
+9,Shadow Of Your Love,Guns N' Roses,rock,intense,0.99,112.0,0.33,0.42,0.0,https://open.spotify.com/track/5tqSUxm3Wpql0dlLMrIAp1,
+10,Recognise,Lost Frequencies,latin,aggressive,0.74,106.0,0.19,0.72,0.15,https://open.spotify.com/track/510UgVCpnUaQ5ACHW2J8gu,
+11,"Slide (Remix) (feat. Pop Smoke, A Boogie Wit da Hoodie & Chris Brown)",H.E.R.,r&b,sad,0.51,97.0,0.17,0.81,0.01,https://open.spotify.com/track/6MO2bfLHKykUgCChFdw91H,
+12,Infinite Ammo,Le Castle Vania,edm,aggressive,0.96,127.0,0.14,0.6,0.0,https://open.spotify.com/track/0nEeyKLtk5vTlbcdvgrCOH,
+13,All the Time - Don Diablo Remix,Zara Larsson,pop,energetic,0.93,124.0,0.61,0.68,0.08,https://open.spotify.com/track/1z1Hg7Vb0AhHDiEmnDE79l,
+14,I Can See,Mac Miller,hip-hop,sad,0.5,114.9,0.05,0.7,0.39,https://open.spotify.com/track/3R8CyhJfVjvgIROd5RSGhQ,
+15,It's So Easy,Guns N' Roses,rock,aggressive,0.97,150.6,0.22,0.38,0.01,https://open.spotify.com/track/63HA3dpnOmdDcazJ9sDfrh,
+16,Handful Of Gold - Hounded Remix,CAZZETTE,latin,intense,0.58,120.0,0.13,0.73,0.12,https://open.spotify.com/track/7oxHEN7q9V67XUReaq0txr,
+17,Richer Than Ever,Fivio Foreign,r&b,sad,0.54,143.0,0.29,0.71,0.0,https://open.spotify.com/track/2BWXfyYzeLcK0pbvPp9Itw,
+18,WOW,Tiësto,edm,aggressive,0.99,128.0,0.19,0.6,0.0,https://open.spotify.com/track/4gxukDJiwApNEgVIh4pHgT,
+19,Call You Mine - Keanu Silva Remix,The Chainsmokers,pop,intense,0.93,122.0,0.28,0.72,0.03,https://open.spotify.com/track/75FpbthrwQmzHlBJLuGdC7,
+20,Futsal Shuffle 2020,Lil Uzi Vert,hip-hop,sad,0.46,137.0,0.3,0.88,0.03,https://open.spotify.com/track/2Ec33AVlkTTq8BHFgBTdQs,
+21,Nightrain,Guns N' Roses,rock,aggressive,0.99,149.4,0.24,0.4,0.11,https://open.spotify.com/track/2vNw57KPaYDzkyPxXYUORX,
+22,Messiah,Klingande,latin,energetic,0.75,100.0,0.62,0.61,0.07,https://open.spotify.com/track/3876zu2BcDL39vLkkJGKLZ,
+23,No Denying,J Hus,r&b,energetic,0.72,140.1,0.53,0.54,0.14,https://open.spotify.com/track/2kUIOTeKv8ZeT6vh9gh7RF,
+24,Threnody - Bombs Away Remix,Naeleck,edm,aggressive,0.93,128.0,0.15,0.84,0.0,https://open.spotify.com/track/3mLLlN1ZdHmlJHkvNON7ou,
+25,Someone You Loved - Future Humans Remix,Lewis Capaldi,pop,energetic,0.83,124.0,0.72,0.65,0.08,https://open.spotify.com/track/1e8PAfcKUYoKkxPhrHqw4x,
+26,Sum 2 Prove,Lil Baby,hip-hop,chill,0.55,124.0,0.42,0.82,0.02,https://open.spotify.com/track/2u3EyuCqqV31woqGvO9LBz,
+27,Out Ta Get Me,Guns N' Roses,rock,energetic,0.97,140.7,0.45,0.41,0.06,https://open.spotify.com/track/5x6alRKb9sdCidGQz5luEd,
+28,Never Alone,Felix Jaehn,latin,chill,0.83,126.0,0.45,0.68,0.06,https://open.spotify.com/track/4w3InOZmItJiSlhnkr3lv6,
+29,Juicy (feat. Tyga),Doja Cat,r&b,energetic,0.65,170.0,0.48,0.79,0.1,https://open.spotify.com/track/7f5trao56t7sB7f14QDTmp,
+30,Loudness War,Fukkk Offf,edm,energetic,0.84,128.0,0.73,0.84,0.0,https://open.spotify.com/track/17NCISfYJl0GITXs8G75Ae,
+31,Beautiful People (feat. Khalid) - Jack Wins Remix,Ed Sheeran,pop,energetic,0.92,125.0,0.58,0.68,0.08,https://open.spotify.com/track/7fvUMiyapMsRRxr07cU8Ef,
+32,Money Talk,Rich The Kid,hip-hop,chill,0.64,155.0,0.58,0.8,0.03,https://open.spotify.com/track/2YwC2IM0ykBxtMBH9aMe5m,
+33,Mr. Brownstone,Guns N' Roses,rock,energetic,0.94,106.1,0.58,0.49,0.03,https://open.spotify.com/track/4DnEyHNO8MdhFYFrDq73BV,
+34,Better Off Alone,Y.V.E. 48,latin,sad,0.51,112.0,0.18,0.72,0.06,https://open.spotify.com/track/12f3UbBnYHrZ7vbRXfyDA9,
+35,Purpose (feat. G Herbo),Calboy,r&b,energetic,0.69,155.0,0.71,0.84,0.21,https://open.spotify.com/track/0vXVI7kPKK2p6XO4rybEHC,
+36,Deja Vu,Wolfgang Gartner,edm,intense,0.67,127.9,0.33,0.66,0.0,https://open.spotify.com/track/0qqgd6DGBRaI8oI0opqW0S,
+37,Never Really Over - R3HAB Remix,Katy Perry,pop,aggressive,0.86,112.6,0.15,0.45,0.19,https://open.spotify.com/track/2OAylPUDDfwRGfe0lYqlCQ,
+38,BOP,DaBaby,hip-hop,happy,0.79,126.8,0.84,0.77,0.19,https://open.spotify.com/track/6Ozh9Ok6h4Oi1wUSLtBseN,
+39,Knockin' On Heaven's Door,Guns N' Roses,rock,chill,0.74,132.4,0.38,0.5,0.02,https://open.spotify.com/track/2C4aYxNpoPkmoZ3ZdPeuOB,
+40,All or Nothing - Sultan + Shepard Remix,Lost Frequencies,latin,chill,0.86,125.9,0.39,0.73,0.38,https://open.spotify.com/track/52DNTZvyZREUZC6dEjq3J6,
+41,NIGHTTIME (Interlude),Russ,r&b,chill,0.56,142.0,0.88,0.82,0.34,https://open.spotify.com/track/3X6KN4WFgPYBETFMMX675P,
+42,Game Time (feat. Ninja),3LAU,edm,energetic,0.96,95.0,0.52,0.53,0.0,https://open.spotify.com/track/229MM2St7SnW43nT8ADlG8,
+43,Post Malone (feat. RANI) - GATTÜSO Remix,Sam Feldt,pop,chill,0.9,127.9,0.37,0.54,0.03,https://open.spotify.com/track/6b1RNvAcJjQH73eZO4BLAB,
+44,First Place,Polo G,hip-hop,chill,0.57,137.2,0.56,0.66,0.01,https://open.spotify.com/track/5rSVQzJQ5nMUcFJDkJMfzL,
+45,Don't Cry (Original),Guns N' Roses,rock,intense,0.57,124.2,0.24,0.44,0.0,https://open.spotify.com/track/0ZEhlT9v8CdOKu55zhYGv9,
+46,Are You Mine,Alex Schulz,latin,energetic,0.69,126.0,0.59,0.61,0.1,https://open.spotify.com/track/4kIYLdQ0eoiZaVrGVWLvqn,
+47,Red Eye,7715,r&b,energetic,0.65,131.9,0.66,0.78,0.3,https://open.spotify.com/track/1BtFqF8pw7OEFCHjvKUcx7,
+48,Rave,SOVTH,edm,energetic,0.95,126.0,0.74,0.79,0.0,https://open.spotify.com/track/72qHiPkoZdxpkhyBPvehRB,
+49,Tough Love - Tiësto Remix / Radio Edit,Avicii,pop,chill,0.94,127.0,0.37,0.59,0.02,https://open.spotify.com/track/7bF6tCO3gFb8INrEDcjNT5,
+50,No Regrets (feat. Don Toliver),Eminem,hip-hop,aggressive,0.75,134.9,0.07,0.76,0.0,https://open.spotify.com/track/1lO9CZo6eDrOy0S7khgryG,
+51,My Michelle,Guns N' Roses,rock,intense,0.94,103.5,0.31,0.44,0.17,https://open.spotify.com/track/2dyfo7lqKI7NtSAhUZwnoJ,
+52,Electric Feel (Kygo Remix),Henry Green,latin,melancholic,0.37,102.0,0.37,0.71,0.24,https://open.spotify.com/track/0toJeVTW2hHX9qYVmdOpBs,
+53,Like A Pro,Blac Youngsta,r&b,chill,0.48,164.9,0.43,0.86,0.01,https://open.spotify.com/track/4gRkhkJHnmtR3eVEPQtpEw,
+54,Outlaw,Bassjackers,edm,aggressive,0.88,105.0,0.05,0.67,0.01,https://open.spotify.com/track/1ctoZDhYkpKa0o9B9Wjen3,
+55,If I Can't Have You - Gryffin Remix,Shawn Mendes,pop,energetic,0.82,125.0,0.59,0.64,0.06,https://open.spotify.com/track/1IXGILkPm0tOCNeq00kCPa,
+56,Suicidal,YNW Melly,hip-hop,sad,0.37,140.0,0.23,0.74,0.33,https://open.spotify.com/track/1iSqfoUFnQwV0QW1EfUit8,
+57,Think About You,Guns N' Roses,rock,intense,0.98,170.4,0.32,0.24,0.07,https://open.spotify.com/track/267z5eJwlfiP5FZ3CklTtK,
+58,Déjà Vu,Sam Feldt,latin,chill,0.47,120.0,0.41,0.75,0.13,https://open.spotify.com/track/2vajU8g5DJCuthr5pb7RVT,
+59,Princ3,Not3s,r&b,energetic,0.69,105.5,0.7,0.56,0.18,https://open.spotify.com/track/57xrUUzrdlVEQXBnsx6AWB,
+60,Bang,RICCI,edm,energetic,0.82,123.0,0.72,0.88,0.11,https://open.spotify.com/track/4WlBtGJRZgJjWikusfISrj,
+61,Cross Me (feat. Chance the Rapper & PnB Rock) - M-22 Remix,Ed Sheeran,pop,happy,0.92,122.0,0.75,0.68,0.15,https://open.spotify.com/track/3eFJI470ALf1EYjywPRsJy,
+62,OUT WEST (feat. Young Thug),JACKBOYS,hip-hop,intense,0.59,139.9,0.31,0.8,0.01,https://open.spotify.com/track/6gi6y1xwmVszDWkUqab1qw,
+63,You're Crazy,Guns N' Roses,rock,intense,0.98,122.0,0.35,0.42,0.01,https://open.spotify.com/track/0GQuzKlkH0otZ01oMFzsSu,
+64,We Start Fires,Little Giants,latin,intense,0.9,120.0,0.35,0.68,0.03,https://open.spotify.com/track/0hsMhZA3gguNuHOcDsGmOf,
+65,Last Name (feat. Lil Durk),Future,r&b,intense,0.57,113.3,0.34,0.67,0.17,https://open.spotify.com/track/1wTH87zcNcR4vn1iJLDv0c,
+66,My Shit Bang,Awnix & Toobaï,edm,energetic,0.94,124.0,0.57,0.94,0.0,https://open.spotify.com/track/3A0X0wsZIvlsMdb7ZA57pM,
+67,Hate Me - R3HAB Remix,Ellie Goulding,pop,intense,0.77,123.1,0.33,0.44,0.15,https://open.spotify.com/track/3iJeF2izF1QcpCgUc97BLl,
+68,TOES (feat. Lil Baby & Moneybagg Yo),DaBaby,hip-hop,chill,0.58,160.0,0.54,0.82,0.08,https://open.spotify.com/track/2FvD20Z8aoWIePi7PoN8sG,
+69,Anything Goes,Guns N' Roses,rock,intense,0.97,152.2,0.28,0.37,0.03,https://open.spotify.com/track/7iLeu3HnJt7hkxfrqO55V4,
+70,What I'd Give,LVNDSCAPE,latin,energetic,0.67,107.0,0.51,0.74,0.01,https://open.spotify.com/track/5MFr2IB9u3t7nYdRL53viF,
+71,Whisper,Blac Youngsta,r&b,energetic,0.78,102.0,0.58,0.89,0.03,https://open.spotify.com/track/1oHkXeW88HEtFt6P3TvBIt,
+72,Get Away (feat. Rama Duke),Breathe Carolina,edm,energetic,0.96,126.0,0.54,0.52,0.0,https://open.spotify.com/track/7G2Ax4k5WN0fGlQZQKWXwr,
+73,Body On My,Loud Luxury,pop,energetic,0.73,122.0,0.69,0.74,0.04,https://open.spotify.com/track/6e0CvGZf7CouOpYF8toXHC,
+74,Dead Man Walking (feat. Future),2 Chainz,hip-hop,energetic,0.7,150.0,0.54,0.85,0.04,https://open.spotify.com/track/35Ycb1cMPK6tyNMsTepijg,
+75,Rocket Queen,Guns N' Roses,rock,energetic,0.94,111.6,0.55,0.46,0.03,https://open.spotify.com/track/5j6WdDC183izbbjedKsSAe,
+76,Whatever You Like - Radio Edit,Dasco,latin,energetic,0.81,110.0,0.54,0.67,0.04,https://open.spotify.com/track/200UDgTJl6xvSejJzMP6Ne,
+77,Cyber Sex,Doja Cat,r&b,energetic,0.66,131.0,0.82,0.92,0.32,https://open.spotify.com/track/1ghvzmzpx2nnrbx7wtpMgo,
+78,Virtual Gaming,Naeleck,edm,aggressive,0.97,128.0,0.19,0.66,0.0,https://open.spotify.com/track/6SG6Tf9em9kbueirgail0n,
+79,SOS - Laidback Luke Tribute Remix / Radio Edit,Avicii,pop,energetic,0.92,123.9,0.68,0.57,0.01,https://open.spotify.com/track/3eLdNmnRWr9gIyBcqTSSti,
+80,Woah,Lil Baby,hip-hop,chill,0.6,143.0,0.43,0.88,0.02,https://open.spotify.com/track/598yNsG1JFrGd4n2kMoz7F,
+81,Live And Let Die,Guns N' Roses,rock,aggressive,0.79,152.4,0.25,0.26,0.01,https://open.spotify.com/track/04MNKrAnzrHDUzuXAtNoLr,
+82,Save Tonight,Sam Feldt,latin,aggressive,0.78,115.0,0.24,0.63,0.1,https://open.spotify.com/track/70PH29yzcK8ZQVseOZlAJG,
+83,Netflix & Chill,Fredo,r&b,chill,0.62,132.0,0.63,0.86,0.14,https://open.spotify.com/track/31m40qBxoj4iMSnQLkq8nP,
+84,2020 - Radio Edit,Chris Burke,edm,aggressive,0.97,130.0,0.07,0.57,0.01,https://open.spotify.com/track/3J2gbESlzrz86jonlkE2Qg,
+85,Summer Days (feat. Macklemore & Patrick Stump of Fall Out Boy) - Tiësto Remix,Martin Garrix,pop,aggressive,0.78,126.1,0.24,0.69,0.01,https://open.spotify.com/track/55nMnifaQWKe3f9cbwOXwx,
+86,How I Move (feat. Lil Baby),Flipp Dinero,hip-hop,chill,0.64,120.0,0.81,0.83,0.1,https://open.spotify.com/track/0jBJIQuToUUOEx7JJkiPzm,
+87,You Could Be Mine,Guns N' Roses,rock,intense,0.98,151.0,0.32,0.35,0.01,https://open.spotify.com/track/09PTdECef2Uxix7ma0HCxs,
+88,Baianá,Bakermat,latin,energetic,0.72,122.0,0.47,0.56,0.0,https://open.spotify.com/track/7MUazB4rGIqFFIkjT95rCO,
+89,"Writing on the Wall (feat. Post Malone, Cardi B & Rvssian)",French Montana,r&b,energetic,0.84,112.0,0.49,0.77,0.29,https://open.spotify.com/track/7ntUbTIwmwOD6ygCMRZT6e,
+90,I Want to Know,Divite,edm,intense,0.76,127.9,0.29,0.56,0.08,https://open.spotify.com/track/4bOWUh4oWJC3R5n6jDBLh7,
+91,South of the Border (feat. Camila Cabello & Cardi B) - Andy Jarvis Remix,Ed Sheeran,pop,energetic,0.83,125.0,0.72,0.81,0.13,https://open.spotify.com/track/1EJgymgJHcjSOGSHcYaxvW,
+92,Peta (feat. Meek Mill),Roddy Ricch,hip-hop,intense,0.57,140.1,0.27,0.78,0.01,https://open.spotify.com/track/4bl1HBZliBuYpFZjWgefE4,
+93,Patience,Guns N' Roses,rock,melancholic,0.27,120.5,0.37,0.46,0.71,https://open.spotify.com/track/7D5n2kpYH2WSqIyEO9MeXf,
+94,Ha Leh Lou Ya,Robin Schulz,latin,intense,0.78,120.0,0.3,0.71,0.01,https://open.spotify.com/track/1gAbEXZi4ZrmA5KPQARXrD,
+95,W (feat. Gunna),Koffee,r&b,happy,0.72,101.0,0.9,0.86,0.18,https://open.spotify.com/track/6xW2g0c5uSoa3S6xk9eI4j,
+96,Flowers - RudeLies Remix,Jacob Tillberg,edm,energetic,0.9,126.0,0.71,0.66,0.0,https://open.spotify.com/track/5IR4eSVnuXPu8pJtQuzC5I,
+97,All My Friends - Eden Prince Remix,AJ Mitchell,pop,chill,0.9,118.1,0.37,0.69,0.07,https://open.spotify.com/track/5WaXMQMlQpq8pwIdaFP43L,
+98,Death (feat. DaBaby),Trippie Redd,hip-hop,energetic,0.82,164.0,0.61,0.8,0.06,https://open.spotify.com/track/6YfTl5YupXOQBKiJJLrxcw,
+99,Used To Love Her,Guns N' Roses,rock,happy,0.83,135.1,0.91,0.61,0.43,https://open.spotify.com/track/2uduMoxSNLkDBhyLS2JroT,
+100,Illuminate,AINT,latin,chill,0.82,122.0,0.35,0.71,0.06,https://open.spotify.com/track/25xMfbsrHq7gZFtiGenVm9,
+101,DROPPED OUTTA COLLEGE,24kGoldn,r&b,sad,0.38,120.0,0.19,0.91,0.01,https://open.spotify.com/track/2aV5ZEAvHwvL332EsJ1gWc,
+102,What to Do,GLDN,edm,chill,0.63,100.0,0.5,0.7,0.2,https://open.spotify.com/track/1IiXinz5S6xFKsPj7OW6Em,
+103,Say My Name (feat. Bebe Rexha & J Balvin) - Lucas & Steve Remix,David Guetta,pop,energetic,0.75,120.0,0.52,0.68,0.04,https://open.spotify.com/track/3TjLsDgL0bTbSQIF6M5Ki8,
+104,ORANGE SODA,Baby Keem,hip-hop,intense,0.56,85.0,0.11,0.83,0.18,https://open.spotify.com/track/5FkoSXiJPKTNyYgALRJFhD,
+105,Double Talkin' Jive,Guns N' Roses,rock,aggressive,0.97,98.4,0.12,0.35,0.0,https://open.spotify.com/track/46AtSShP5IL2Ls3uHpxmt8,
+106,I'll Be Back,Sam Feldt,latin,chill,0.6,120.1,0.5,0.72,0.28,https://open.spotify.com/track/7iymoplUkeIAat6dSn6wrR,
+107,Forever,NLE Choppa,r&b,energetic,0.73,90.1,0.55,0.6,0.38,https://open.spotify.com/track/3fx31TjnwvwZIyAGHhOhA1,
+108,Dancing,Wolvero,edm,energetic,0.78,125.0,0.73,0.77,0.01,https://open.spotify.com/track/0QRRQ4HfvekI1U8TEdVYJe,
+109,Dancing With A Stranger (With Normani) - Cheat Codes Remix,Sam Smith,pop,intense,0.56,112.0,0.32,0.75,0.1,https://open.spotify.com/track/0GfS3y8Jd7SHWd9R51s7Fo,
+110,High Fashion (feat. Mustard),Roddy Ricch,hip-hop,chill,0.5,98.0,0.51,0.83,0.27,https://open.spotify.com/track/07KXEDMj78x68D884wgVEm,
+111,Civil War,Guns N' Roses,rock,chill,0.79,140.0,0.38,0.34,0.08,https://open.spotify.com/track/0EHzXpyi1swR8sMpbVHcLJ,
+112,Skyline,Möwe,latin,energetic,0.87,118.0,0.63,0.63,0.03,https://open.spotify.com/track/0HkwDCJIbWijtfKg63gQBJ,
+113,Fangirl,Lil Peep,r&b,intense,0.56,152.9,0.27,0.48,0.0,https://open.spotify.com/track/4Yt4jOTZExnjcrMrN0rGi0,
+114,Damn Daniel - Radio Mix,Bombs Away,edm,energetic,0.96,128.1,0.72,0.71,0.03,https://open.spotify.com/track/1KWrQXjHUvVUwjTypwDD2S,
+115,Let It Be Me - Sondr Remix,Steve Aoki,pop,aggressive,0.82,122.7,0.23,0.47,0.01,https://open.spotify.com/track/2v3DuCVBbopteJqdM7aKQK,
+116,VIBEZ,DaBaby,hip-hop,energetic,0.65,154.2,0.78,0.77,0.11,https://open.spotify.com/track/0fySG6A6qLE8IvDpayb5bM,
+117,Since I Don't Have You,Guns N' Roses,rock,intense,0.65,69.4,0.24,0.26,0.48,https://open.spotify.com/track/3qjLlHdGbwDQYKYldJp56p,
+118,44th and 8th,Sean Bradford,latin,intense,0.69,120.0,0.26,0.84,0.42,https://open.spotify.com/track/3q1dhgO6MmeA7LUoz86BPh,
+119,I Wanna Rock (feat. Gunna),G-Eazy,r&b,energetic,0.85,100.0,0.7,0.78,0.01,https://open.spotify.com/track/5bzaS5tAni5oUpW7bWVdtY,
+120,Carry On,F.O.O.L,edm,chill,0.64,128.0,0.6,0.74,0.01,https://open.spotify.com/track/2b5quz1xqBnmUeYYPdPkuS,
+121,Heaven - David Guetta & MORTEN Remix,Avicii,pop,aggressive,0.93,125.9,0.2,0.57,0.0,https://open.spotify.com/track/4QAUGy6k7c3IOAhgWz52r7,
+122,Hop Off A Jet (feat. Travis Scott),Young Thug,hip-hop,chill,0.48,145.0,0.35,0.82,0.01,https://open.spotify.com/track/3RZftiuTcLOqpsd8ZlwNhr,
+123,There Was A Time,Guns N' Roses,rock,chill,0.92,180.0,0.39,0.3,0.03,https://open.spotify.com/track/2PrmCyoClC4ulLJR42z74O,
+124,Love That We Need,Silience,latin,energetic,0.78,124.0,0.56,0.58,0.0,https://open.spotify.com/track/58U52B6rDjT30RIquT51dE,
+125,Goodbye,Blac Youngsta,r&b,energetic,0.83,142.1,0.7,0.89,0.01,https://open.spotify.com/track/456VGUkWQopbY9ObfXnAvs,
+126,425,Friz,edm,chill,0.46,127.0,0.48,0.85,0.0,https://open.spotify.com/track/5OgXcMDZUPp6Lf3IH3HRvM,
+127,All Around The World (La La La) - Marnik Remix,R3HAB,pop,energetic,0.91,135.0,0.71,0.71,0.09,https://open.spotify.com/track/3Ciaf6WgvG95TGRGxQ1yO8,
+128,UP THE SMOKE (with Offset),Stunna 4 Vegas,hip-hop,happy,0.77,143.0,0.9,0.91,0.05,https://open.spotify.com/track/09TZsMHXEtQkdmMJZPLKup,
+129,14 Years,Guns N' Roses,rock,energetic,0.93,138.5,0.55,0.41,0.03,https://open.spotify.com/track/3E5yOnpyHFerNmTVGn8ZXd,
+130,Pumped Up,Klingande,latin,energetic,0.73,123.0,0.64,0.73,0.01,https://open.spotify.com/track/6lFbdi743kgerMZDjSqbuA,
+131,How TF,Deante' Hitchcock,r&b,happy,0.82,83.8,0.91,0.73,0.59,https://open.spotify.com/track/3OKjt7tEwniRCq984dsx7f,
+132,Ocean (feat. Khalid) - David Guetta Remix,Martin Garrix,edm,chill,0.82,127.1,0.36,0.61,0.09,https://open.spotify.com/track/2Ceq5Ty6rJqazoZIWyS0Vc,
+133,Don't Leave Me Alone (feat. Anne-Marie) - EDX's Indian Summer Remix,David Guetta,pop,intense,0.82,123.9,0.34,0.68,0.05,https://open.spotify.com/track/1mC2UjWt25Oixtqu7C6suL,
+134,Red Light,Tee Grizzley,hip-hop,aggressive,0.72,98.0,0.21,0.85,0.0,https://open.spotify.com/track/3Gzcb65waeZYidm0vSaelM,
+135,Attitude,Guns N' Roses,rock,energetic,0.98,187.8,0.61,0.34,0.0,https://open.spotify.com/track/0ivarc4umuzp5I3J7lPDJc,
+136,Blackbird,Sam Feldt,latin,aggressive,0.74,118.0,0.17,0.7,0.2,https://open.spotify.com/track/61blBldjlrjCOiMnRfNSFk,
+137,GAMES ON YOUR PHONE,24kGoldn,r&b,chill,0.61,152.9,0.49,0.68,0.15,https://open.spotify.com/track/2EsyJN3AvC3zBlkQpb119M,
+138,Young Ones - RudeLies Remix,Avenza,edm,energetic,0.94,128.2,0.71,0.66,0.02,https://open.spotify.com/track/3T7ZHIgO30bKeASQppPtM6,
+139,Slow Dance (feat. Ava Max) - Sam Feldt Remix,AJ Mitchell,pop,chill,0.85,124.0,0.37,0.73,0.11,https://open.spotify.com/track/2wenGTypSYHXl1sN1pNC7X,
+140,No Idea,Don Toliver,hip-hop,chill,0.61,128.0,0.35,0.66,0.56,https://open.spotify.com/track/3VyjsVV24RmBIbWJAeUJNu,
+141,Ain't It Fun,Guns N' Roses,rock,chill,0.95,119.2,0.4,0.32,0.0,https://open.spotify.com/track/39WoLsd8lNAdmYLr7z5o5G,
+142,Midnight Sky,Sol Calor,latin,intense,0.62,90.8,0.18,0.67,0.1,https://open.spotify.com/track/7JuGl6cntiqvXVgXJFSggk,
+143,Must Be,J Hus,r&b,energetic,0.68,90.7,0.6,0.54,0.03,https://open.spotify.com/track/2n1oPHJVMPWJkjgHwVcksY,
+144,Waiting For Love,Brooks,edm,energetic,0.84,127.9,0.71,0.57,0.0,https://open.spotify.com/track/5e9lzDRWdQR6gGHjiTcg4M,
+145,Do You Mean (feat. Ty Dolla $ign & bülow) - Myon Remix,The Chainsmokers,pop,chill,0.89,110.0,0.42,0.62,0.02,https://open.spotify.com/track/4sqABRRGU7CzcHXCyxUzFw,
+146,Somebody,Internet Money,hip-hop,intense,0.67,89.9,0.33,0.63,0.36,https://open.spotify.com/track/735RSTb2xbtWbDtKD9XDYi,
+147,Don't Damn Me,Guns N' Roses,rock,aggressive,0.99,161.9,0.24,0.28,0.0,https://open.spotify.com/track/4BZdQn690mETPLKmNDhbGi,
+148,Tired - Kygo Remix,Alan Walker,latin,intense,0.74,123.9,0.34,0.6,0.03,https://open.spotify.com/track/3t0J8vI9StQD8KIBkT2Cp5,
+149,On God,Kanye West,r&b,chill,0.89,72.6,0.39,0.41,0.07,https://open.spotify.com/track/2SasoXZyv82yYgHiVOvxQn,
+150,Promises - David Guetta Remix,Calvin Harris,edm,intense,0.7,125.2,0.23,0.59,0.19,https://open.spotify.com/track/5plG80hc7j4siXDhcUamjU,
+151,Hold Me While You Wait - Steve Void Remix,Lewis Capaldi,pop,energetic,0.76,124.9,0.47,0.68,0.1,https://open.spotify.com/track/5dy3WUywjZcalTno1io8TQ,
+152,Famous Hoes,NLE Choppa,hip-hop,intense,0.63,81.5,0.33,0.73,0.35,https://open.spotify.com/track/35Xf2ABjPzUXKz19akd7Jj,
+153,Chinese Democracy,Guns N' Roses,rock,aggressive,0.8,133.9,0.16,0.47,0.0,https://open.spotify.com/track/5dlAkAIEusU1FJcyaYMgVm,
+154,Breathin' (feat. Cara Hughes),Bortharm,latin,chill,0.72,125.9,0.37,0.71,0.04,https://open.spotify.com/track/4QonXqjNiT2KXPkTkZy3tD,
+155,When I Lie,Lil Peep,r&b,intense,0.59,150.9,0.26,0.74,0.0,https://open.spotify.com/track/7CS41pvRBhejuFs4m5nwtr,
+156,De bara jag här,Nørd,edm,chill,0.63,120.0,0.51,0.81,0.01,https://open.spotify.com/track/3edfAZPM28vwbPjLD2iGBc,
+157,One Thing Right - Firebeatz Remix,Marshmello,pop,intense,0.85,126.0,0.35,0.68,0.01,https://open.spotify.com/track/2M9GeaCQXrV12J0wzBxIwi,
+158,What I Please (feat. Denzel Curry),Smokepurpp,hip-hop,energetic,0.71,139.9,0.54,0.8,0.04,https://open.spotify.com/track/0eHFPf7gom9ztF7Jc6FP6C,
+159,Right Next Door To Hell,Guns N' Roses,rock,aggressive,0.99,100.7,0.15,0.37,0.01,https://open.spotify.com/track/1416zt0Z35YVGt97dXMbxu,
+160,Moment,Sander W.,latin,intense,0.73,120.0,0.35,0.82,0.0,https://open.spotify.com/track/5TL60rdO2ruxtVb3dCTtUJ,
+161,Monster,Future,r&b,intense,0.69,133.0,0.13,0.86,0.1,https://open.spotify.com/track/4NeioZ97QrelO02IXj4uYf,
+162,Summertime Sadness (Lana Del Rey Vs. Cedric Gervais) - Cedric Gervais Remix,Lana Del Rey,edm,aggressive,0.81,126.1,0.11,0.57,0.02,https://open.spotify.com/track/7MYX0Vu0uMjVLCiy804sdX,
+163,Close To Me (with Diplo) (feat. Swae Lee) - CID Remix,Ellie Goulding,pop,chill,0.91,126.0,0.4,0.66,0.03,https://open.spotify.com/track/1zzOMDmkRZy0g9f4JTAZKn,
+164,U Played (feat. Lil Baby),Moneybagg Yo,hip-hop,happy,0.85,135.0,0.88,0.88,0.0,https://open.spotify.com/track/3yD2LWeCCFu7ybBO3lwbXM,
+165,New Rose,Guns N' Roses,rock,intense,0.96,177.0,0.34,0.33,0.0,https://open.spotify.com/track/3kSsbFBOdaflBNNJkiG1ja,
+166,Wishing Well,Sam Feldt,latin,chill,0.65,101.0,0.38,0.7,0.42,https://open.spotify.com/track/3a4UuAErF1VMAkwqzkc1tj,
+167,Finer Things,Polo G,r&b,sad,0.45,178.0,0.13,0.51,0.07,https://open.spotify.com/track/7oBW80497A8axagr4aC9U6,
+168,Promisers,Stone Forte,edm,aggressive,0.73,150.0,0.16,0.64,0.0,https://open.spotify.com/track/6jpjYncRJR54VB1xH8ZKnj,
+169,So Am I - Toby Green Remix,Ava Max,pop,chill,0.94,128.0,0.37,0.62,0.0,https://open.spotify.com/track/4OFFY6L5ywYM1TwhXX69wQ,
+170,Make No Sense,YoungBoy Never Broke Again,hip-hop,happy,0.73,154.9,0.96,0.88,0.02,https://open.spotify.com/track/6klLvorLoo1sxvZcjJIY8I,
+171,Better,Guns N' Roses,rock,chill,0.78,98.0,0.39,0.56,0.1,https://open.spotify.com/track/3nW5v0Htr1ySk8czTJIA2V,
+172,Baby,Bakermat,latin,energetic,0.92,126.0,0.64,0.71,0.14,https://open.spotify.com/track/1bA2ZK7CFxEMnyn1dWP2jp,
+173,Mr. Ferrari,GASHI,r&b,aggressive,0.79,100.1,0.18,0.77,0.07,https://open.spotify.com/track/4FI61LWcjeKuaG52jcuAOK,
+174,Bang Your Head - Naeleck & KATFYR Remix,Fukkk Offf,edm,aggressive,0.97,130.0,0.21,0.68,0.01,https://open.spotify.com/track/0HdgslFKTE3hi2lCdOf2GJ,
+175,When You Leave - Breathe Carolina Remix,Nikki Vianna,pop,happy,0.91,119.9,0.82,0.68,0.03,https://open.spotify.com/track/1hr5Y2i4NlE3LPvQZ9Q5Ao,
+176,"Camelot (feat. Yo Gotti, BlocBoy JB & Moneybagg Yo) - Remix",NLE Choppa,hip-hop,happy,0.88,175.0,0.86,0.79,0.32,https://open.spotify.com/track/05JdgtCKkZ5CoOjM5KS4EG,
+177,Sorry,Guns N' Roses,rock,sad,0.5,147.5,0.21,0.4,0.07,https://open.spotify.com/track/4g9TfQAiEN6lDNRJJsiU9T,
+178,Boy Oh Boy,Möwe,latin,chill,0.79,122.0,0.41,0.7,0.01,https://open.spotify.com/track/59bem62WIxhdH76jIWEm6S,
+179,Pose (feat. Megan Thee Stallion & Lil Uzi Vert),Yo Gotti,r&b,chill,0.73,120.1,0.44,0.92,0.0,https://open.spotify.com/track/57ciWTOKgrXVBxktMJyUB1,
+180,Steppin' Forward - Designer Drugs Remix,DJ Mykal,edm,aggressive,0.98,129.0,0.16,0.81,0.0,https://open.spotify.com/track/6JSCyK7eMY4ye0EmuK2Q7g,
+181,Mother - Fedde Le Grand Remix,Charlie Puth,pop,chill,0.87,128.1,0.36,0.64,0.03,https://open.spotify.com/track/1aT7vltGhkjyMI3F3aO3A4,
+182,HIGHEST IN THE ROOM (feat. ROSALÍA & Lil Baby) - REMIX,Travis Scott,hip-hop,sad,0.49,153.1,0.11,0.56,0.06,https://open.spotify.com/track/7h0d2h0fUmzbs7zeFigJPn,
+183,Sympathy For The Devil,Guns N' Roses,rock,aggressive,0.95,108.5,0.23,0.32,0.02,https://open.spotify.com/track/6fx2QjZU1Pf5DsHXMdGt0W,
+184,Himalaya,LVNDSCAPE,latin,aggressive,0.77,120.0,0.07,0.43,0.03,https://open.spotify.com/track/310yA0OSNvWriki14qBLeY,
+185,"Twisted (feat. Juicy J, Logic & A$AP Rocky)",French Montana,r&b,happy,0.87,84.9,0.91,0.85,0.01,https://open.spotify.com/track/3CiXFXXykPmgZAKyK5iQ95,
+186,Out of this,Teal Sky,edm,chill,0.52,123.0,0.54,0.77,0.14,https://open.spotify.com/track/4wGqPjTb7TFzC1kpTJOVXU,
+187,Signs - Eden Prince Remix,Starley,pop,energetic,0.81,122.0,0.5,0.7,0.11,https://open.spotify.com/track/4YaU1EjXIkdRdkOI4cCZys,
+188,6 Kiss,Trippie Redd,hip-hop,sad,0.45,142.0,0.23,0.69,0.11,https://open.spotify.com/track/7tgjDlQsMR8RvkdlNCJA58,
+189,Yesterdays,Guns N' Roses,rock,chill,0.85,170.6,0.43,0.36,0.07,https://open.spotify.com/track/0SvH3iaSrSb8zZnMCEis6C,
+190,Rivers - Sam Feldt & De Hofnar Remix,Thomas Jack,latin,chill,0.63,125.0,0.41,0.73,0.05,https://open.spotify.com/track/4ctpogwllZ06lgqpFORcZR,
+191,Bury Me,View,r&b,intense,0.58,89.5,0.15,0.58,0.04,https://open.spotify.com/track/03j7YmO2dZ8nEY5N5131hz,
+192,Get Wkd,Sesco,edm,chill,0.98,130.0,0.41,0.65,0.0,https://open.spotify.com/track/713tpVMmKAaeJwuRFIZ1KT,
+193,Ruin My Life - Steve James Remix,Zara Larsson,pop,energetic,0.84,124.0,0.64,0.72,0.01,https://open.spotify.com/track/0Fc9QSMX6fgEBgDjUax7t7,
+194,Immortal,21 Savage,hip-hop,energetic,0.87,184.2,0.66,0.74,0.01,https://open.spotify.com/track/4IO8X9W69dIQe0EC5ALXhq,
+195,Raw Power,Guns N' Roses,rock,chill,1.0,181.3,0.38,0.31,0.0,https://open.spotify.com/track/2foNAckCzsyD0HJUbmhTZJ,
+196,Show Me Love - EDX Remix / Radio Edit,Sam Feldt,latin,energetic,0.67,121.0,0.68,0.84,0.31,https://open.spotify.com/track/4bAmAVdks2Y84VNVVLXFwN,
+197,Rules,Doja Cat,r&b,energetic,0.71,72.0,0.69,0.6,0.14,https://open.spotify.com/track/0S56ARhyAIZ5OzFX54H2pH,
+198,Pursuit Of Happiness - Extended Steve Aoki Remix (Explicit),Kid Cudi,edm,energetic,0.69,128.0,0.62,0.72,0.01,https://open.spotify.com/track/5PX4uS1LqlWEPL69phPVQQ,
+199,Torn - KREAM Remix,Ava Max,pop,energetic,0.86,125.0,0.73,0.74,0.0,https://open.spotify.com/track/7AasLZ4TYgh7dbJXZxcZVE,
+200,Bang Bang,YNW Melly,hip-hop,chill,0.52,179.7,0.44,0.66,0.16,https://open.spotify.com/track/66FltlEV09mPJYAyfYm8De,
+201,If The World,Guns N' Roses,rock,happy,0.74,146.4,0.78,0.65,0.01,https://open.spotify.com/track/2lWfuwRnN6aSk50TPx6eCk,
+202,Rebel Yell,Klingande,latin,intense,0.71,122.0,0.31,0.66,0.18,https://open.spotify.com/track/6gyAv8ubr2vaTRdn5bftyb,
+203,MAD GAAL,BEAM,r&b,happy,0.71,99.9,0.88,0.81,0.19,https://open.spotify.com/track/1i2ujygcFXUBEJucbsBvKQ,
+204,Threnody,Naeleck,edm,intense,0.75,128.0,0.31,0.71,0.0,https://open.spotify.com/track/0REinjAZvoW0PrhDS2aHAg,
+205,Quite Miss Home - Steve Void Remix,James Arthur,pop,chill,0.81,125.0,0.35,0.72,0.11,https://open.spotify.com/track/7p4jpmyBnOpqQ3rSGJzZ7w,
+206,Heart On Ice - Remix,Rod Wave,hip-hop,sad,0.37,79.0,0.32,0.76,0.17,https://open.spotify.com/track/1K2xWMZP8mgMXAR5SpcLQu,
+207,Hair Of The Dog,Guns N' Roses,rock,energetic,0.97,134.3,0.6,0.52,0.01,https://open.spotify.com/track/1kq4BX4zZHyr4O5cJGcduh,
+208,Better,Hot Shade,latin,chill,0.74,110.0,0.36,0.57,0.08,https://open.spotify.com/track/69uCmYNvkqnvIpyTKJXZ5P,
+209,In Love with the K (feat. BlocBoy JB),Swagger Rite,r&b,sad,0.48,123.9,0.27,0.82,0.0,https://open.spotify.com/track/7o37Ph6EcGzjpoPnRL2MRd,
+210,Say It - Illenium Remix,Flume,edm,chill,0.77,149.7,0.43,0.48,0.03,https://open.spotify.com/track/5Z5OCdMKuwtOX1z1076TNZ,
+211,Love Me Less (feat. Quinn XCII) - Party Pupils Remix,MAX,pop,happy,0.83,128.0,0.89,0.75,0.08,https://open.spotify.com/track/4sLtguRBis05qfsBgJ1IdN,
+212,Reply (feat. Lil Uzi Vert),A Boogie Wit da Hoodie,hip-hop,intense,0.62,112.2,0.22,0.51,0.02,https://open.spotify.com/track/364spZLB5bhNlnPrzvUB41,
+213,Black Leather,Guns N' Roses,rock,aggressive,0.99,137.6,0.2,0.47,0.01,https://open.spotify.com/track/2dsamqceYOKqLNx2Ch6Zhz,
+214,Moments,Klangkarussell,latin,chill,0.6,124.0,0.39,0.78,0.17,https://open.spotify.com/track/0e4xfVTScciruWRTHG3Myh,
+215,Heartless (feat. Mustard),Polo G,r&b,intense,0.64,160.0,0.33,0.78,0.15,https://open.spotify.com/track/028JxheELfIvvY4zBXuMjw,
+216,Take A Sip - Dodge & Fuski Remix,Naeleck,edm,energetic,0.99,150.0,0.6,0.62,0.0,https://open.spotify.com/track/4Ja9nYFkfPS7D9qiZFMUrH,
+217,Happier - Matt Medved Remix,Marshmello,pop,happy,0.83,122.0,0.79,0.82,0.13,https://open.spotify.com/track/508lUjbGcPrL0CfvHC7UvI,
+218,That's Tuff (feat. Quavo),Rich The Kid,hip-hop,intense,0.64,138.0,0.31,0.9,0.64,https://open.spotify.com/track/3JERoo6pokCgQ81z79Jpmo,
+219,Shotgun Blues,Guns N' Roses,rock,aggressive,0.99,190.5,0.21,0.26,0.0,https://open.spotify.com/track/638OrV0KtFGrxvLoAUvxCY,
+220,Start A Riot - Thundatraxx Remix,BANNERS,latin,energetic,0.77,95.0,0.62,0.64,0.01,https://open.spotify.com/track/0EA7tn6U2YpoUIOjN3AP02,
+221,J. Gotti,View,r&b,chill,0.61,139.9,0.5,0.68,0.05,https://open.spotify.com/track/33XAmcT5fPi1USyjAFCMcC,
+222,Gravity,Depdramez,edm,aggressive,0.93,128.0,0.13,0.71,0.0,https://open.spotify.com/track/3LcL0BRnO3EgoAn9Y1ljNL,
+223,Side Effects - Fedde Le Grand Remix,The Chainsmokers,pop,energetic,0.85,126.0,0.66,0.63,0.04,https://open.spotify.com/track/7FDaS1k08rwMoAThmzUkOZ,
+224,G Walk (with Chris Brown),Lil Mosey,hip-hop,energetic,0.71,90.0,0.72,0.74,0.28,https://open.spotify.com/track/4E08gEca6avoGx5SS4MM6T,
+225,Dust N' Bones,Guns N' Roses,rock,chill,0.92,129.5,0.45,0.45,0.02,https://open.spotify.com/track/4vtXsXvSYaTfKQ0dJXbJGu,
+226,Chasing After You,Sam Feldt,latin,chill,0.91,125.0,0.36,0.61,0.01,https://open.spotify.com/track/67jtXlxQs82ATZhfdywYJa,
+227,Taste (Make It Shake),Aitch,r&b,relaxed,0.44,97.8,0.71,0.76,0.28,https://open.spotify.com/track/1xPpYbCaJWonL7IFXPDjON,
+228,FRIENDS - R3hab Remix,Marshmello,edm,energetic,0.81,104.9,0.7,0.55,0.03,https://open.spotify.com/track/18YRKiIZO4qDEc5Ik0Cry6,
+229,Good Things Fall Apart (with Jon Bellion) [Tiësto's Big Room Remix],ILLENIUM,pop,energetic,0.81,130.0,0.49,0.56,0.01,https://open.spotify.com/track/6m8SIT10j41SPpPFOknTmP,
+230,Ready Set (feat. Big Sean),Kash Doll,hip-hop,chill,0.62,96.0,0.48,0.85,0.0,https://open.spotify.com/track/050ud0e5cmIYjmXplDugVQ,
+231,Pretty Tied Up (The Perils Of Rock N' Roll Decadence),Guns N' Roses,rock,intense,0.99,139.0,0.26,0.43,0.04,https://open.spotify.com/track/5bGxSfPQfAsC6sBcHT3aZs,
+232,Never Gonna Give You Up,Mac Beez,latin,happy,0.75,106.0,0.86,0.77,0.33,https://open.spotify.com/track/5fnDDcjcXKUvJ6iSnpiU0v,
+233,Woah (feat. D3Mstreet),KRYPTO9095,r&b,chill,0.52,144.0,0.62,0.89,0.01,https://open.spotify.com/track/5lN7UtvhpwEHzifSjKw3z2,
+234,Violence - Teo Moss Remix,Naeleck,edm,intense,0.72,128.0,0.27,0.64,0.0,https://open.spotify.com/track/1irGtQgn5giYnadMiD6gfT,
+235,Paradise - Bazzi vs. Black Caviar Remix,Bazzi vs.,pop,energetic,0.81,124.0,0.68,0.73,0.0,https://open.spotify.com/track/5Vwgf4MVO0vLv8fbxaGGiW,
+236,Go In,Lil Tjay,hip-hop,energetic,0.7,122.0,0.8,0.8,0.12,https://open.spotify.com/track/4YrS33mjBWWchoLJTkAKwt,
+237,This I Love,Guns N' Roses,rock,sad,0.44,92.2,0.13,0.26,0.6,https://open.spotify.com/track/2FEWcWHnDmGD6WSqpW4VYu,
+238,Above the Clouds,Robin Schulz,latin,intense,0.6,122.0,0.2,0.57,0.02,https://open.spotify.com/track/6wHdTGv5xb3HU7As15DLda,
+239,"Just in Case (feat. Swizz Beatz, Rick Ross & DMX)",Godfather of Harlem,r&b,energetic,0.91,90.5,0.67,0.47,0.08,https://open.spotify.com/track/4QQh68kaayJYrYyovGrkHy,
+240,Sunny,Robert Falcon,edm,energetic,0.81,126.0,0.64,0.71,0.01,https://open.spotify.com/track/17nwt89Pq3pSwJMesCSqsv,
+241,White Mercedes - EDX's Miami Sunset Remix,Charli XCX,pop,energetic,0.77,124.0,0.59,0.85,0.01,https://open.spotify.com/track/5scxjvcdozadBoRRN0UMaM,
+242,BEST ON EARTH (feat. BIA),Russ,hip-hop,energetic,0.76,180.0,0.62,0.57,0.22,https://open.spotify.com/track/2Xo3rLHjXfdb4avN68aQyi,
+243,Move To The City - Live In Japan / 1992,Guns N' Roses,rock,intense,0.97,159.1,0.35,0.25,0.0,https://open.spotify.com/track/1JIQmOrYNMohZ8oygnm9Bg,
+244,Wild Church,Kungs,latin,chill,0.74,123.9,0.35,0.51,0.08,https://open.spotify.com/track/58aeU18mt15CnihIz4MsS3,
+245,"Hallelujah (feat. Buddy, A$AP Ferg & Wale)",Godfather of Harlem,r&b,happy,0.9,75.0,0.86,0.7,0.65,https://open.spotify.com/track/1PJqOBKNQPiCPkknqWLeJU,
+246,I Follow Rivers - The Magician Remix,Lykke Li,edm,intense,0.7,122.0,0.31,0.79,0.02,https://open.spotify.com/track/4Jv7lweGIUOFQ7Oq2AtAh9,
+247,Higher Love,Kygo,pop,chill,0.68,104.0,0.4,0.69,0.02,https://open.spotify.com/track/6oJ6le65B3SEqPwMRNXWjY,
+248,Take It Down (feat. Offset),Pardison Fontaine,hip-hop,sad,0.49,143.0,0.34,0.92,0.04,https://open.spotify.com/track/34e2WyzmjG2aDk7KykOOZZ,
+249,Knockin' On Heaven's Door - Live In London / 1992,Guns N' Roses,rock,chill,0.89,147.5,0.36,0.27,0.0,https://open.spotify.com/track/2da7wnI5OoV89TsdKMM81k,
+250,Be My Lover,Sam Feldt,latin,happy,0.74,120.0,0.75,0.75,0.03,https://open.spotify.com/track/1aajQbw23khpQMme1AeKI6,
+251,No Rappers (feat. E-40),G-Eazy,r&b,energetic,0.73,102.1,0.52,0.78,0.05,https://open.spotify.com/track/7u9CKCgpGAm9UiSXQ70I46,
+252,Tiger,NoiseMakers,edm,chill,0.99,128.0,0.44,0.63,0.0,https://open.spotify.com/track/7vCfRri9TQ2k71GyVgGdre,
+253,Unlove You,Armin van Buuren,pop,energetic,0.93,116.9,0.66,0.68,0.03,https://open.spotify.com/track/2tilX6FUl0IwFgiOYjuc6V,
+254,Big Drip,Fivio Foreign,hip-hop,energetic,0.66,140.0,0.47,0.81,0.19,https://open.spotify.com/track/4DkZDzcHicZBXCEdA19oWs,
+255,Sweet Child O' Mine - Live In Paris / 1992,Guns N' Roses,rock,chill,0.93,134.2,0.41,0.23,0.0,https://open.spotify.com/track/0yqcmfdOv3RuDXKaloCKxY,
+256,Don't Let Go,Viva La Panda,latin,intense,0.7,119.9,0.3,0.62,0.45,https://open.spotify.com/track/1L0ZuhK7CHY33fUTQuWG1U,
+257,Drive Way (feat. Azul Wynter),GASHI,r&b,aggressive,0.73,158.0,0.04,0.65,0.0,https://open.spotify.com/track/0nkwj667p0oMEURBST8Nyx,
+258,Purgatory,Ryllz,edm,energetic,0.9,180.0,0.65,0.7,0.15,https://open.spotify.com/track/5UhQJc1gY9I667PZt90WEw,
+259,bad guy (with Justin Bieber),Billie Eilish,pop,chill,0.45,135.1,0.68,0.67,0.25,https://open.spotify.com/track/3yNZ5r3LKfdmjoS3gkhUCT,
+260,Dior,Pop Smoke,hip-hop,energetic,0.81,142.1,0.65,0.55,0.21,https://open.spotify.com/track/79s5XnCN4TJKTVMSmOx8Ep,
+261,Reckless Life (Original Demo Version),Hollywood Rose,rock,aggressive,0.92,124.7,0.24,0.37,0.01,https://open.spotify.com/track/7xKNLe9qqIIEW3I83x4crd,
+262,Too Good,A&G,latin,energetic,0.66,108.1,0.7,0.73,0.23,https://open.spotify.com/track/2ZIMKOI0DT7wM3qTND0IWm,
+263,"Cross the Path (feat. Swizz Beatz, A.CHAL & Jidenna)",Godfather of Harlem,r&b,happy,0.94,186.1,0.77,0.57,0.17,https://open.spotify.com/track/2NMHScIl7Ihx0ZozSm8Jl9,
+264,Sun In Our Eyes - Don Diablo Remix,MØ,edm,intense,0.86,125.9,0.32,0.7,0.06,https://open.spotify.com/track/1Cfws8y490Zpsqsyeme6V1,
+265,Freaking Me Out - Keanu Silva Remix,Ava Max,pop,intense,0.93,122.0,0.29,0.76,0.13,https://open.spotify.com/track/478QYNLw6dhTTx4oEkhBeq,
+266,I Think I Luv Her,Tyla Yaweh,hip-hop,chill,0.61,84.0,0.84,0.9,0.0,https://open.spotify.com/track/6VYXuUz1nYMap8gtqeIrQB,
+267,Take Me to Your Heart,Michael Learns To Rock,rock,melancholic,0.44,122.0,0.39,0.65,0.24,https://open.spotify.com/track/7rdtBpPpe4knfd7aD98h9X,
+268,Tonight and Every Night,Robin Schulz,latin,intense,0.64,124.0,0.29,0.77,0.28,https://open.spotify.com/track/3nbtUMjRUH5VDwhvvcPRF8,
+269,Running the Streets (feat. A Boogie Wit Da Hoodie & Denzel Curry),Rick Ross,r&b,intense,0.62,70.5,0.23,0.54,0.07,https://open.spotify.com/track/3s9f1LQ6607eDj9UYCzmgk,
+270,Violence - Original Mix,Naeleck,edm,energetic,0.94,128.0,0.69,0.74,0.0,https://open.spotify.com/track/6qQVJNUPbgIdoQR4pqtQKv,
+271,Heaven Can Wait - The Aston Shuffle Remix,Sia,pop,chill,0.86,122.0,0.44,0.62,0.0,https://open.spotify.com/track/3C4fzUgIP3ahkhOBdP38GM,
+272,HAD ENOUGH (feat. Quavo & Offset),Don Toliver,hip-hop,energetic,0.79,148.0,0.67,0.75,0.25,https://open.spotify.com/track/7LGWmZaoS7jZJ5tEi9EcDi,
+273,The Actor - 2014 Remastered Version,Michael Learns To Rock,rock,chill,0.44,80.2,0.56,0.69,0.22,https://open.spotify.com/track/44OKaUDVpDynn3LWNIwqMO,
+274,Oxas,GAMPER & DADONI,latin,chill,0.59,125.0,0.48,0.76,0.03,https://open.spotify.com/track/3Zg6kO3S4FQ0jMfTIgHzyl,
+275,Slide,H.E.R.,r&b,sad,0.47,97.0,0.2,0.83,0.08,https://open.spotify.com/track/2rTnVB1bvwxHtaIl4uVu7f,
+276,Bang,Top $helf,edm,aggressive,0.92,135.1,0.16,0.87,0.02,https://open.spotify.com/track/3z180uQXJRohgpkze58UEN,
+277,When It Comes To You - Benny Benassi & BB Team Remix,Sean Paul,pop,chill,0.89,122.0,0.41,0.79,0.05,https://open.spotify.com/track/2k4c9ZAlIYHyXiJ4i20FO7,
+278,Her,DAO,hip-hop,intense,0.72,90.0,0.33,0.74,0.1,https://open.spotify.com/track/4Chy83oRs3pToekNNpvTU6,
+279,Sleeping Child - 2014 Remastered Version,Michael Learns To Rock,rock,chill,0.51,92.9,0.9,0.74,0.07,https://open.spotify.com/track/65PbE3qfKElGTcweQMmbzf,
+280,High And Low,Sam Feldt,latin,chill,0.68,115.0,0.39,0.66,0.39,https://open.spotify.com/track/4PwXNVqkIM8KBuEgYFqDiE,
+281,LIKE I WANT YOU,Giveon,r&b,chill,0.35,119.8,0.46,0.67,0.76,https://open.spotify.com/track/1Gv8NYJeqQNXXrYQ1c1r4e,
+282,Issues - Alan Walker Remix,Julia Michaels,edm,energetic,0.77,113.9,0.63,0.76,0.14,https://open.spotify.com/track/3abKAw6reL2U3vhAe98ZsY,
+283,Gone - The Wild Remix,Charli XCX,pop,energetic,0.84,124.1,0.59,0.64,0.06,https://open.spotify.com/track/79zGYOcAe2VmJsyQiJX31a,
+284,Sunset Blvd,7apes,hip-hop,chill,0.47,132.0,0.53,0.85,0.03,https://open.spotify.com/track/2VhbfT4qyB4KFhVEDplXxX,
+285,25 Minutes - 2014 Remastered Version,Michael Learns To Rock,rock,sad,0.44,163.5,0.18,0.52,0.05,https://open.spotify.com/track/6lxOK8iqm78PEN2bXcjSEK,
+286,Grow Up,Bolier,latin,energetic,0.7,123.0,0.54,0.82,0.07,https://open.spotify.com/track/5I1K6LJMvIdV5kpHS8tMkr,
+287,Right Back (feat. A Boogie Wit Da Hoodie),Khalid,r&b,chill,0.43,97.0,0.56,0.79,0.09,https://open.spotify.com/track/6PYnUsNEpYC7A4BS2sjw3L,
+288,The Universe Is Yours (feat. Micah Martin),ARMNHMR,edm,aggressive,0.9,152.0,0.23,0.32,0.05,https://open.spotify.com/track/4QIzuPwXBsznrd3THZMEJs,
+289,American Boy - Brooks Remix,Estelle,pop,energetic,0.76,128.1,0.53,0.61,0.1,https://open.spotify.com/track/6B2NRQjtSOtqi67d72r5cx,
+290,Karru,FloFilz,hip-hop,relaxed,0.44,174.0,0.95,0.76,0.24,https://open.spotify.com/track/4aytB0kODhqRLnJwdJqUmW,
+291,Complicated Heart - 2014 Remastered Version,Michael Learns To Rock,rock,chill,0.48,100.1,0.79,0.78,0.41,https://open.spotify.com/track/1v0lDRJHo9mptTxoGFCQ7Y,
+292,Panamalu,Fabio Carry,latin,chill,0.55,115.0,0.45,0.7,0.12,https://open.spotify.com/track/6RxxunHQUOtYojwJGDLB51,
+293,Like I Do,AWA,r&b,chill,0.63,92.1,0.66,0.76,0.4,https://open.spotify.com/track/4LMEdIzw7L81qgmstYHRU9,
+294,The Violence - Sikdope Remix,Asking Alexandria,edm,aggressive,0.96,150.1,0.03,0.58,0.01,https://open.spotify.com/track/0XFZjhpSKttg8UIA1LEge3,
+295,Million Pieces - M-22 Remix,Bastille,pop,energetic,0.99,124.0,0.48,0.64,0.08,https://open.spotify.com/track/08rBIlTMXlF5uEHobZglxv,
+296,A Moment to Bill It - Beat Edit,Summers Sons,hip-hop,sad,0.24,90.5,0.35,0.73,0.54,https://open.spotify.com/track/7tzVMfgxbeMoxpBPz4EKoK,
+297,Out of the Blue - 2014 Remastered Version,Michael Learns To Rock,rock,melancholic,0.4,80.1,0.35,0.61,0.23,https://open.spotify.com/track/4N73fgEEennudER9hXnHOI,
+298,Heatwave (feat. Akon) - HUGEL Remix,Robin Schulz,latin,energetic,0.76,123.0,0.56,0.8,0.01,https://open.spotify.com/track/1Rev0uexcpMr1ERkucbXnT,
+299,Hell N Back,Bakar,r&b,energetic,0.68,210.2,0.72,0.58,0.31,https://open.spotify.com/track/3NRql0A1Ef4RCvT473iqgD,
+300,Let The Bass,Sesco,edm,intense,0.97,128.0,0.27,0.74,0.0,https://open.spotify.com/track/4hOh9Q2A9a8ZPDmTqd5pNn,
+301,joy. (R3HAB Remix),for KING & COUNTRY,pop,energetic,0.81,120.0,0.48,0.75,0.09,https://open.spotify.com/track/1BmdqDrBU5eohtRwHBls6C,
+302,Visit By Cap Kendricks,Funky Notes,hip-hop,happy,0.73,81.6,0.84,0.53,0.34,https://open.spotify.com/track/5vCMqXWUY0gQffbbX1z2eK,
+303,That's Why (You Go Away) - 2014 Remastered Version,Michael Learns To Rock,rock,sad,0.38,127.0,0.34,0.64,0.33,https://open.spotify.com/track/4qg1esFGKNCCRYGVVNrIin,
+304,Leave Me Alone,Sam Feldt,latin,energetic,0.67,104.8,0.55,0.59,0.23,https://open.spotify.com/track/1YEgACMNGb2EGptiOodOyZ,
+305,Be Honest (feat. Burna Boy),Jorja Smith,r&b,energetic,0.74,98.1,0.64,0.76,0.31,https://open.spotify.com/track/5pAbCxt9e3f81lOmjIXwzd,
+306,Lil' Death,Carbon Kevlar,edm,aggressive,0.88,109.0,0.16,0.63,0.0,https://open.spotify.com/track/5jziVuI3ZVihBecguWelsg,
+307,Crash Into Me - Settle Down Steavis Aoki Remix,Steve Aoki,pop,aggressive,0.96,128.0,0.12,0.54,0.0,https://open.spotify.com/track/5rxKInBVj0QE87KenyDiLf,
+308,Wasabi Terraces,Testiculo y Uno,hip-hop,chill,0.24,87.2,0.58,0.81,0.18,https://open.spotify.com/track/0eOOTL9t2P448umBMf8vcS,
+309,I'm Gonna Be Around - 2014 Remastered Version,Michael Learns To Rock,rock,chill,0.47,164.0,0.57,0.57,0.05,https://open.spotify.com/track/5XI2EIihxzTlKLR4UUhedn,
+310,Dizzy,Dimmi,latin,chill,0.51,125.0,0.64,0.81,0.02,https://open.spotify.com/track/7qBNJBQJJjQjYFZlP3IPhK,
+311,10%,KAYTRANADA,r&b,energetic,0.76,108.0,0.61,0.79,0.03,https://open.spotify.com/track/41SwdQIX8Hy2u6fuEDgvWr,
+312,Bang Your Head - Belzebass Remix,Fukkk Offf,edm,chill,0.67,111.0,0.43,0.69,0.0,https://open.spotify.com/track/45xDw2nkvBaBvdoXRl0Sl8,
+313,Old Town Road - Diplo Remix,Lil Nas X,pop,intense,0.77,140.0,0.3,0.77,0.0,https://open.spotify.com/track/3kgKVcBpBGuSeaEC0AZGlb,
+314,Verbania,Wun Two,hip-hop,relaxed,0.34,146.0,0.69,0.61,0.18,https://open.spotify.com/track/6vhSIjj1M9HU9OnOi8sdqX,
+315,Paint My Love - 2014 Remastered Version,Michael Learns To Rock,rock,sad,0.51,142.0,0.25,0.58,0.02,https://open.spotify.com/track/02AT1Z0nscuElXMWBEzEKu,
+316,Seduction,Boris Way,latin,aggressive,0.86,122.0,0.23,0.79,0.1,https://open.spotify.com/track/23OzWEhGGgu7RSqzKhsGhE,
+317,Times (feat. Robn),Moh Flow,r&b,intense,0.64,129.8,0.29,0.72,0.11,https://open.spotify.com/track/4RexiJIjheGmtIoRQDAINh,
+318,Battleship - Original Mix,Teo Moss,edm,intense,0.79,128.0,0.27,0.59,0.0,https://open.spotify.com/track/4LbqL11mb75PKwfQvbVVUJ,
+319,Lovers + Strangers - GATTÜSO Remix,Starley,pop,chill,0.82,126.0,0.39,0.65,0.02,https://open.spotify.com/track/5qCrT9lVmIGxqB8i6bb83P,
+320,sunny,j'san,hip-hop,relaxed,0.43,138.0,0.65,0.81,0.47,https://open.spotify.com/track/0cZcOtDqLaavK7LowhTBsa,
+321,You Took My Heart Away - 2014 Remastered Version,Michael Learns To Rock,rock,sad,0.42,120.9,0.12,0.58,0.18,https://open.spotify.com/track/3FPiGFT19WRb4D0bZlw9PJ,
+322,Regulate - Le Boeuf Remix,Warren G,latin,energetic,0.73,112.0,0.73,0.85,0.07,https://open.spotify.com/track/6RBsFW2PBiJtCYZmNpia5G,
+323,Treehouse (feat. Shotty Horroh),James Arthur,r&b,happy,0.73,154.0,0.8,0.69,0.18,https://open.spotify.com/track/6S1IgeHxxOT9qVWnmsdGxe,
+324,Grimey,Tony Romera,edm,chill,0.91,115.0,0.37,0.64,0.04,https://open.spotify.com/track/18P6dphVW7uRZLfhKZa9Pr,
+325,Promises (with Sam Smith) - David Guetta Remix,Calvin Harris,pop,intense,0.7,125.2,0.23,0.59,0.19,https://open.spotify.com/track/3Lv3frZVXU7Q0JEFvLIzWW,
+326,Haven,Finesse,hip-hop,relaxed,0.19,168.1,0.91,0.69,0.69,https://open.spotify.com/track/06s7XknCVIqABJY8cGMol5,
+327,All Out of Love,Air Supply,rock,melancholic,0.26,108.4,0.36,0.51,0.31,https://open.spotify.com/track/7dQC53NiYOY9gKg3Qsu2Bs,
+328,We Turn The World Around,Tanja La Croix,latin,chill,0.83,122.0,0.37,0.66,0.04,https://open.spotify.com/track/33uV0G85zoAlzHYTJyaGRl,
+329,Juicy,Doja Cat,r&b,energetic,0.66,170.0,0.46,0.79,0.09,https://open.spotify.com/track/7qvsl2pYzrsYgPeFBN5jxp,
+330,Hands Tied Down - Luhv & Friz Remix,Zuma.,edm,energetic,0.72,128.0,0.58,0.88,0.11,https://open.spotify.com/track/5nrsM9j5oNy2SWDY7hsyaP,
+331,Flames (with ZAYN) - R3HAB & Skytech VIP Remix,R3HAB,pop,aggressive,0.79,80.4,0.17,0.35,0.01,https://open.spotify.com/track/2bZYJvVRN5EqIvAUFhUNls,
+332,Triple Double,LESKY,hip-hop,sad,0.22,91.0,0.29,0.73,0.08,https://open.spotify.com/track/63hM1i4OCu2axm2JwbQQXF,
+333,You're the Inspiration - 2006 Remaster,Chicago,rock,chill,0.6,74.0,0.39,0.58,0.37,https://open.spotify.com/track/36lkJSDyMEZoWTqtRj8Q8q,
+334,Freak - Sam Feldt Remix Edit,R3HAB,latin,chill,0.77,118.0,0.44,0.64,0.47,https://open.spotify.com/track/5SNTUBSq1Qzi0URdB443h1,
+335,Phone Numbers,Dominic Fike,r&b,chill,0.54,85.0,0.78,0.88,0.24,https://open.spotify.com/track/3f9Mzvd3URfbbIJBX4pz9Z,
+336,What You Wanted,The Keymakers,edm,energetic,0.69,119.9,0.47,0.78,0.03,https://open.spotify.com/track/6YqUmoIeLNLG1YNcriOufg,
+337,What Am I - SONDR Remix,Why Don't We,pop,energetic,0.84,118.0,0.51,0.54,0.03,https://open.spotify.com/track/3utdq3dPLVD4r7Vv9BnCAI,
+338,ballin,Knowsum,hip-hop,chill,0.38,83.1,0.57,0.61,0.48,https://open.spotify.com/track/1sL9EukureVOZOrx69SiWB,
+339,Truly Madly Deeply,Savage Garden,rock,happy,0.7,168.2,0.78,0.57,0.43,https://open.spotify.com/track/7xUVverKyPPPAW3sDqXhfi,
+340,Maaya,Achtabahn,latin,energetic,0.77,122.0,0.74,0.83,0.63,https://open.spotify.com/track/6p8uFTidsF68EHK5p753gU,
+341,The World Is Mine,Samm Henshaw,r&b,happy,0.91,98.0,0.79,0.56,0.11,https://open.spotify.com/track/4xmq2DFdbkwVqimOKQGZU7,
+342,Funeral March - Original Mix,Black Tiger Sex Machine,edm,aggressive,0.89,180.1,0.22,0.46,0.0,https://open.spotify.com/track/5RTrBe1HfkQD3CtLJ8a2y7,
+343,Cool Kids,Olympis,pop,sad,0.5,126.1,0.12,0.73,0.41,https://open.spotify.com/track/1ppOGANOzMT01Cxh9jx4hN,
+344,Quicky,Fractite,hip-hop,sad,0.12,91.0,0.2,0.74,0.0,https://open.spotify.com/track/7gcVX05HnwUIHev1pkh0ne,
+345,Band On The Run - Remastered 2010,Paul McCartney,rock,chill,0.6,125.0,0.67,0.48,0.08,https://open.spotify.com/track/40b31eggZB30hoqXhGm4qc,
+346,Don't Say A Word,Sam Feldt,latin,energetic,0.68,100.0,0.64,0.77,0.3,https://open.spotify.com/track/1fappIhSOUyng8mHEfYzkP,
+347,Yesterday (feat. Maxx Owa),GASHI,r&b,chill,0.61,98.0,0.41,0.67,0.01,https://open.spotify.com/track/3KKGBhKtAyspFBw8FtNQrL,
+348,Congratulations - Don Diablo VIP Mix,Don Diablo,edm,intense,0.88,124.0,0.26,0.82,0.09,https://open.spotify.com/track/04g1aQFzaegB7ovWaMMIzz,
+349,Loco Contigo (with J. Balvin & Tyga) - Cedric Gervais Remix,DJ Snake,pop,energetic,0.84,124.0,0.46,0.75,0.0,https://open.spotify.com/track/5Shjuje8PRcX7ueEVajrLH,
+350,Sizedrum,Leyze,hip-hop,relaxed,0.2,180.1,0.64,0.78,0.88,https://open.spotify.com/track/3nuSxBQUTn7nidezkdcBf4,
+351,My Sweet Lord,George Harrison,rock,energetic,0.69,121.0,0.54,0.54,0.07,https://open.spotify.com/track/1chu8wc9zbNqTQ2ahROys1,
+352,"Jennie (feat. R. City, Bori)",Felix Jaehn,latin,energetic,0.8,118.1,0.59,0.8,0.09,https://open.spotify.com/track/7uM7YZwNZqdDMG0NfGhmux,
+353,Could've Been (feat. Bryson Tiller),H.E.R.,r&b,melancholic,0.33,103.6,0.4,0.55,0.64,https://open.spotify.com/track/6lzLjIOyWTyTJvk0jraYee,
+354,Hold On (feat. Michel Zitron),Martin Garrix,edm,intense,0.71,128.1,0.32,0.42,0.02,https://open.spotify.com/track/22zxLxXlXrBIm7XaazHNrg,
+355,All Star - Breathe Carolina Remix,Smash Mouth,pop,happy,0.9,115.0,0.75,0.75,0.03,https://open.spotify.com/track/6wKJjrWWP4qpzYbE8oQkc4,
+356,Good Morning,Green Assassin Dollar,hip-hop,relaxed,0.42,75.1,0.78,0.75,0.89,https://open.spotify.com/track/0RVzAEJdh4VsuRIkLqmo7t,
+357,Jealous Guy - Remastered 2010,John Lennon,rock,sad,0.39,131.4,0.25,0.49,0.88,https://open.spotify.com/track/3D9iV6cYkYJRAPFO6DRKIE,
+358,Tripping Off,Kungs,latin,chill,0.61,124.0,0.42,0.72,0.13,https://open.spotify.com/track/5JdhojQ6h2Cy2t6uH5jPAa,
+359,Live Fast - PUBGM,Alan Walker,r&b,intense,0.56,87.5,0.19,0.69,0.1,https://open.spotify.com/track/1VUGWjzlqudhTqvhc17miB,
+360,Make You Mine (feat. Moa Lisa),Mike Williams,edm,intense,0.78,126.0,0.35,0.72,0.02,https://open.spotify.com/track/1ICPREUY4yMNeFEgbNh7D5,
+361,Trampoline - Dave Audé Remix,SHAED,pop,energetic,0.95,126.0,0.5,0.61,0.02,https://open.spotify.com/track/6EDH26ppl7R8oV4tGilCkS,
+362,Earth,Beaumont,hip-hop,relaxed,0.34,140.1,0.94,0.78,0.71,https://open.spotify.com/track/2APhx63Q8xpqlQ1lkomqTO,
+363,Photograph,Ringo Starr,rock,energetic,0.7,111.1,0.9,0.62,0.02,https://open.spotify.com/track/1hwN2eAwsXgktvw9Qe8TrP,
+364,Dancer (Kygo Remix),Didrik Thulin,latin,chill,0.56,120.0,0.84,0.73,0.04,https://open.spotify.com/track/7ctdCk91bL7jjDx3hmbB5z,
+365,Pony,Julian Perretta,r&b,energetic,0.74,144.0,0.58,0.61,0.02,https://open.spotify.com/track/59K1LiDT4btNGyOekA1ghR,
+366,Sweater Weather,Gaullin,edm,aggressive,0.87,125.1,0.24,0.57,0.01,https://open.spotify.com/track/6siDDghVE7fxel5o7fE4OF,
+367,Stay (Don't Go Away) [feat. Raye] - Mark Knight Remix,David Guetta,pop,energetic,0.99,125.0,0.66,0.61,0.09,https://open.spotify.com/track/4RaN7556EogBfF80klMEX2,
+368,Leaves covered by snow,No Spirit,hip-hop,sad,0.32,90.0,0.11,0.47,0.68,https://open.spotify.com/track/6BwCkzxd3h6eA5xqOUZzUY,
+369,How? - Remastered 2010,John Lennon,rock,sad,0.35,74.2,0.21,0.54,0.89,https://open.spotify.com/track/4k9pqSKBHYdTGjzNeRyQ0o,
+370,Sun Don't Shine,Klangkarussell,latin,intense,0.56,119.9,0.21,0.46,0.19,https://open.spotify.com/track/6n0OQD5aGspHuwFPJ2ePGC,
+371,ALREADY,Beyoncé,r&b,energetic,0.73,67.3,0.55,0.65,0.08,https://open.spotify.com/track/6tgEc2O1uFHcZDKPoo6PC8,
+372,Young Money,DubVision,edm,energetic,0.98,126.0,0.68,0.66,0.01,https://open.spotify.com/track/0xYqWfml0Wh2OWPCJ9qLKb,
+373,With You - Dexter Remix,Kaskade,pop,energetic,0.79,126.1,0.47,0.68,0.12,https://open.spotify.com/track/1nwoWaqzB30bD4IPqRNuex,
+374,Winter In Lofi Land,Katashi Kaitō,hip-hop,energetic,0.66,83.0,0.56,0.78,0.17,https://open.spotify.com/track/0QiMXPWqr4HkJICdUxAwCw,
+375,Every Night - Remastered 2011,Paul McCartney,rock,relaxed,0.4,94.3,0.87,0.6,0.59,https://open.spotify.com/track/70mg60zcy50n3NWrjWlyRY,
+376,Oh Baby,Seizo,latin,chill,0.8,124.0,0.39,0.7,0.03,https://open.spotify.com/track/2MmmLzAFA2XmKB4hP843gh,
+377,Lights On,Izzy Bizu,r&b,chill,0.51,76.0,0.41,0.67,0.05,https://open.spotify.com/track/0vpBmYdeqltCcOpufZCLcx,
+378,Good Thing (feat. Kehlani) - Marc Benjamin Remix,Zedd,edm,aggressive,0.82,127.9,0.19,0.49,0.1,https://open.spotify.com/track/1IdnTCh4GlzkjoceN6LVpQ,
+379,Safety (feat. DJ Snake) - Dark Heart 2am Mix,GASHI,pop,intense,0.8,124.0,0.29,0.71,0.02,https://open.spotify.com/track/4fDBElPGDqZQ3rJorZTm2w,
+380,no stress,Oilix,hip-hop,energetic,0.7,90.0,0.73,0.61,0.14,https://open.spotify.com/track/2NEjPjHPuTjUqQ8MoIWi0Z,
+381,Blow Away - 2004 Mix,George Harrison,rock,intense,0.63,115.2,0.23,0.64,0.3,https://open.spotify.com/track/67F9MFQj4YZG2i0V0HCMUs,
+382,Fires (feat. Scarlett Quinn),Tim Arisu,latin,sad,0.53,125.0,0.29,0.75,0.0,https://open.spotify.com/track/5wNJY5ICnoVqzrfZMfHx7l,
+383,Oh My God,Lord Siva,r&b,chill,0.69,87.0,0.44,0.64,0.12,https://open.spotify.com/track/33JqYIiKMTwSOXZOrn3Rl5,
+384,Long Way Home,Tritonal,edm,chill,0.8,129.9,0.41,0.51,0.05,https://open.spotify.com/track/4RdZfdkgW1OmkajhvcOxA1,
+385,Beautiful (feat. Camila Cabello) - Bazzi vs. EDX's Ibiza Sunrise Remix,Bazzi vs.,pop,energetic,0.86,122.0,0.45,0.69,0.06,https://open.spotify.com/track/6AZ21kPj2a0INgf3uCviVu,
+386,Sao Paulo Sunset,Saib,hip-hop,happy,0.92,176.2,0.76,0.69,0.32,https://open.spotify.com/track/0vTJP35J4M1PY9iAA8UmbV,
+387,Maybe I’m Amazed - Remastered 2011,Paul McCartney,rock,chill,0.49,79.3,0.37,0.47,0.39,https://open.spotify.com/track/42dQmgOPH74StNUDD1hgYf,
+388,Fireproof - Embody Remix,Coleman Hell,latin,energetic,0.82,119.0,0.64,0.7,0.01,https://open.spotify.com/track/0ZNkenDGP8wVlnEwfiBJYO,
+389,Do Well,Pip Millett,r&b,energetic,0.79,94.5,0.74,0.82,0.33,https://open.spotify.com/track/48k1KCYemNpwdgb34xX8sQ,
+390,Alone (feat. Anjulie & Jeffrey Jey) - Club Mix,Marnik,edm,intense,0.93,134.0,0.33,0.56,0.0,https://open.spotify.com/track/4PclDQ2lYPmIuhj4G3swK1,
+391,Talk - Disclosure VIP,Khalid,pop,energetic,0.87,129.0,0.56,0.78,0.02,https://open.spotify.com/track/3uXHSf9sSIpOJWuC1H8DiU,
+392,Venice,Gyvus,hip-hop,chill,0.56,95.0,0.8,0.88,0.33,https://open.spotify.com/track/5VmL8CrjM82tIGWwum8Cbo,
+393,Woman,John Lennon,rock,energetic,0.66,79.7,0.75,0.59,0.38,https://open.spotify.com/track/6r8cZQUc0zieslYpGuMmLj,
+394,Own the Night,Tropixx,latin,intense,0.7,105.0,0.18,0.61,0.34,https://open.spotify.com/track/0DHUariIorcAgunTr0GTy2,
+395,Don't Ask,Aeris Roves,r&b,melancholic,0.42,178.0,0.39,0.62,0.41,https://open.spotify.com/track/1HPYQsdYYNgtSvm8JOtsWk,
+396,Unlove You (feat. Ne-Yo) - Club Mix,Armin van Buuren,edm,intense,0.92,127.8,0.3,0.5,0.01,https://open.spotify.com/track/38PZRw7TuspVpgr6kyZh0d,
+397,Spicy - Majestic Remix,Herve Pagez,pop,happy,0.84,122.0,0.96,0.81,0.0,https://open.spotify.com/track/4Q9iBGT9b9CVTtDwsgQWnl,
+398,Rio Roadtrippin',Ozoyo,hip-hop,happy,0.77,79.0,0.83,0.72,0.13,https://open.spotify.com/track/76RXCXdZaVZ9LHbmBypZnM,
+399,Jet - Remastered 2010,Paul McCartney,rock,chill,0.74,128.9,0.42,0.5,0.02,https://open.spotify.com/track/13VWHWIIVckG3bHq6oduFJ,
+400,The Sweetest Sin,RÆVE,latin,aggressive,0.8,124.0,0.16,0.69,0.2,https://open.spotify.com/track/57wbOuofBE6Cb3mMPuQ24i,
+401,Real Games,Lucky Daye,r&b,chill,0.37,71.0,0.55,0.68,0.45,https://open.spotify.com/track/4i53smHJgzRgTEI9F2mZ93,
+402,Menage A Trois - Ellipso Remix,LIZOT,edm,intense,0.86,128.0,0.29,0.6,0.06,https://open.spotify.com/track/2V2omxQCbMUcCW1qht8N7x,
+403,Don't Leave Me Lonely (feat. Yebba) - Claptone Remix,Mark Ronson,pop,energetic,0.78,125.0,0.46,0.78,0.04,https://open.spotify.com/track/6LCsZ8ARrIq0n9nr6gM2ru,
+404,Nacada Drive,Testiculo y Uno,hip-hop,energetic,0.84,93.9,0.63,0.68,0.05,https://open.spotify.com/track/0FouIjnjH3ygThiuPuBatM,
+405,Stand By Me - Remastered,John Lennon,rock,chill,0.56,105.0,0.63,0.63,0.29,https://open.spotify.com/track/3ntrdR24dLkKrzSGRv1FlH,
+406,Stuck On You,On June,latin,chill,0.52,121.0,0.4,0.73,0.49,https://open.spotify.com/track/6HdURgU5JoS6IbMrTCC3QM,
+407,All Night (BTS World Original Soundtrack) [Pt. 3],BTS,r&b,energetic,0.71,120.0,0.67,0.72,0.19,https://open.spotify.com/track/70sKIAQgaVN2zWEEyOpyMZ,
+408,How It Goes,Pharien,edm,intense,0.91,126.1,0.29,0.62,0.24,https://open.spotify.com/track/1wMjnwqop6alJrCML0odYa,
+409,Treehouse - R3HAB Remix,James Arthur,pop,intense,0.78,88.0,0.29,0.37,0.01,https://open.spotify.com/track/27F9FlipD657qYRQT3qxFm,
+410,Fave Thing,Funky Notes,hip-hop,sad,0.4,169.5,0.23,0.52,0.21,https://open.spotify.com/track/6VCeEqyExn5hfV1dBsGDIm,
+411,No-No Song,Ringo Starr,rock,chill,0.53,118.8,0.92,0.9,0.13,https://open.spotify.com/track/2YnZugg0pdEkAtSHR4dwFo,
+412,If You're Hearing This,Hook N Sling,latin,chill,0.56,101.9,0.43,0.71,0.12,https://open.spotify.com/track/1aJ1xeEQ1ivKGnTeuYolJk,
+413,Girls Need Love (with Drake) - Remix,Summer Walker,r&b,sad,0.43,97.0,0.09,0.66,0.44,https://open.spotify.com/track/0mfCH4nfpshBQR9ueZP5eP,
+414,Something Like That,Mike Candys,edm,intense,0.92,125.1,0.3,0.72,0.16,https://open.spotify.com/track/5rmkdWaxZb2jp5KNATEWXq,
+415,Hearts Ain't Gonna Lie - Eden Prince Remix,Arlissa,pop,energetic,0.83,117.8,0.6,0.61,0.2,https://open.spotify.com/track/6B9cqNooxIyPfr3P5EB8LA,
+416,Raw Quartet,Cookin Soul,hip-hop,sad,0.47,84.0,0.34,0.66,0.16,https://open.spotify.com/track/1xHXZxN2boq8o6ohlAlB1O,
+417,Junk - Remastered 2011,Paul McCartney,rock,sad,0.09,90.7,0.32,0.71,0.81,https://open.spotify.com/track/54CASntZ5zw4e9YiBX0zAT,
+418,Call Me Over,Dusky Grey,latin,energetic,0.65,105.0,0.51,0.83,0.17,https://open.spotify.com/track/65AuuSC0parBq0hAFyA22v,
+419,Bricks,Tommy Genesis,r&b,intense,0.62,125.0,0.33,0.86,0.01,https://open.spotify.com/track/6lL4XxFC1AssoWX7pYrxvr,
+420,Catching Fire,Ryos,edm,intense,0.91,128.1,0.34,0.63,0.08,https://open.spotify.com/track/1dVbC0XoM4VxpDkrv1tcjf,
+421,Call You Mine,The Chainsmokers,pop,energetic,0.7,104.0,0.5,0.59,0.23,https://open.spotify.com/track/05CwHjIk71RXVU40boRMnR,
+422,Vaca,Wun Two,hip-hop,relaxed,0.34,142.1,0.68,0.75,0.12,https://open.spotify.com/track/6B6QA7QrMPio472SsQjQnh,
+423,Love - Remastered 2010,John Lennon,rock,sad,0.06,81.0,0.16,0.61,0.89,https://open.spotify.com/track/0SEmf7XdvzCmmEjtpZKIKl,
+424,World Can Wait,Sam Feldt,latin,intense,0.58,105.0,0.26,0.73,0.15,https://open.spotify.com/track/3d7xGRzPWvMUJtJanQiD7x,
+425,Make It Out Alive (feat. SiR),Nao,r&b,chill,0.65,147.9,0.62,0.67,0.67,https://open.spotify.com/track/0VXinRGqxFxr1BKrOrC9pP,
+426,Never Be The Same,Tritonal,edm,intense,0.87,128.0,0.28,0.5,0.02,https://open.spotify.com/track/2N7Qm7YdgvWlg8ZoxLkOND,
+427,Post Malone (feat. RANI),Sam Feldt,pop,chill,0.64,107.4,0.65,0.59,0.08,https://open.spotify.com/track/0qc4QlcCxVTGyShurEv1UU,
+428,Fantasia,El Jazzy Chavo,hip-hop,sad,0.5,87.0,0.29,0.67,0.01,https://open.spotify.com/track/1pqkpQx65J0uwl5PbnUDuJ,
+429,The Back Seat Of My Car,Paul McCartney,rock,chill,0.52,163.2,0.48,0.27,0.71,https://open.spotify.com/track/4nLuHzKM936R5IDgVwuDh7,
+430,The Sun - Klingande Remix Radio Edit,Parov Stelar,latin,energetic,0.76,124.9,0.46,0.61,0.09,https://open.spotify.com/track/5ahvjrjn7ymaeaWKFZrsca,
+431,Sit Back,IAMDDB,r&b,sad,0.34,86.3,0.33,0.58,0.19,https://open.spotify.com/track/5b0nFlX4ha3vBqKEPYiwme,
+432,All Night Long,Jonas Blue,edm,intense,0.81,125.9,0.33,0.57,0.01,https://open.spotify.com/track/7rRMmhC027ixjjXzuZYoMv,
+433,Here With Me,Marshmello,pop,intense,0.56,100.0,0.18,0.79,0.06,https://open.spotify.com/track/5icOoE6VgqFKohjWWNp0Ac,
+434,Think for Yourself,Moonspatz,hip-hop,energetic,0.81,85.0,0.56,0.69,0.35,https://open.spotify.com/track/0J9C432nUkMtgKiHQrVF1L,
+435,Watching The Wheels,John Lennon,rock,intense,0.61,82.9,0.27,0.61,0.41,https://open.spotify.com/track/4K0IHrrajSNyuYCaJaiNH8,
+436,Looking For Love,Nick Martin,latin,energetic,0.89,105.0,0.46,0.62,0.01,https://open.spotify.com/track/3CIzp3oPhSkSMZjANQPtVV,
+437,Imported (with 6LACK),Jessie Reyez,r&b,chill,0.64,111.1,0.36,0.73,0.2,https://open.spotify.com/track/5zXmmhtXrhDbYnScaYpqZg,
+438,Go To War,Hardwell,edm,aggressive,0.83,132.1,0.15,0.55,0.0,https://open.spotify.com/track/7ENBXir2EaAuMnCZUQIDoL,
+439,Easier - Seeb Remix,5 Seconds of Summer,pop,energetic,0.75,97.9,0.72,0.56,0.07,https://open.spotify.com/track/6GIRtKNXokeu25nn7U6Hu8,
+440,Forward Backward,Max Keeble,hip-hop,chill,0.47,80.0,0.79,0.72,0.79,https://open.spotify.com/track/6ekeactpFOI9b9NzwWDDb9,
+441,Mind Games - Remastered 2010,John Lennon,rock,chill,0.83,132.2,0.43,0.41,0.29,https://open.spotify.com/track/3QmUhaY5KZiOuaUH8H71LG,
+442,Forever And A Day - LVNDSCAPE Remix,Bolier,latin,energetic,0.87,118.4,0.48,0.68,0.03,https://open.spotify.com/track/4MmESCOyomLv2BmcHkVAQY,
+443,Redbone,Childish Gambino,r&b,relaxed,0.36,160.0,0.61,0.74,0.17,https://open.spotify.com/track/3kxfsdsCpFgN412fpnW85Y,
+444,Nothing Else (When I Think Of You) - Steff da Campo Remix,Joe Stone,edm,energetic,0.81,126.0,0.51,0.72,0.03,https://open.spotify.com/track/2Vig1N0eNlrkY2XyYJdH6H,
+445,Sixteen,Ellie Goulding,pop,energetic,0.8,109.9,0.54,0.67,0.27,https://open.spotify.com/track/4PkIDTPGedm0enzdvilLNd,
+446,rhythmuss sein,Knowsum,hip-hop,sad,0.41,84.1,0.35,0.73,0.95,https://open.spotify.com/track/6cx8ChG8jGa5Qc91PIO2yF,
+447,Bluebird - Remastered 2010,Paul McCartney,rock,relaxed,0.4,88.1,0.71,0.77,0.08,https://open.spotify.com/track/2vbu6iSwyXGalSzaqLBiYH,
+448,Home (feat. Nico Santos) - Marcapasos Radio Remix,Topic,latin,chill,0.73,123.0,0.39,0.75,0.05,https://open.spotify.com/track/2NsWGd3UslepVF25pKw1sp,
+449,LOVE AGAIN,Daniel Caesar,r&b,chill,0.44,77.0,0.53,0.55,0.41,https://open.spotify.com/track/2fhePAlCSsJplwkjqMYpVm,
+450,Perfect (feat. Haris) - LUM!X Remix,Lucas & Steve,edm,energetic,0.87,127.9,0.51,0.72,0.0,https://open.spotify.com/track/3m0BCyPaS5BN5iQgtdPr0u,
+451,Never Really Over,Katy Perry,pop,chill,0.88,100.0,0.39,0.77,0.19,https://open.spotify.com/track/5PYQUBXc7NYeI1obMKSJK0,
+452,Ready to Diet,Kevoe West,hip-hop,sad,0.44,90.0,0.3,0.6,0.0,https://open.spotify.com/track/7sTVsEhtLy217gr6739xF4,
+453,Beautiful Boy (Darling Boy),John Lennon,rock,chill,0.47,111.4,0.43,0.57,0.73,https://open.spotify.com/track/1f1QPwS422JMbg2aRW66bw,
+454,On My Side,Hounded,latin,chill,0.61,115.0,0.49,0.67,0.5,https://open.spotify.com/track/5hRVBXMn6TFyOncZTYl7ej,
+455,Psycho (feat. Ty Dolla $ign),Post Malone,r&b,chill,0.56,140.1,0.46,0.75,0.55,https://open.spotify.com/track/3swc6WTsr7rl9DqQKQA55C,
+456,Over It,Audien,edm,chill,0.69,128.0,0.43,0.62,0.28,https://open.spotify.com/track/6k7bhsnDWywB3wbTKtqem9,
+457,All You Need To Know (feat. Calle Lehmann),Gryffin,pop,aggressive,0.79,140.0,0.23,0.51,0.01,https://open.spotify.com/track/4Gcv5SsxnQWpmOnUI19EJk,
+458,Whales,Cap Kendricks,hip-hop,sad,0.33,82.8,0.06,0.45,0.81,https://open.spotify.com/track/6sCNSFRrvhVlLGWJTvTvbm,
+459,What Is Life,George Harrison,rock,happy,0.83,131.2,0.89,0.47,0.01,https://open.spotify.com/track/1zZdGnwXDLfVe8V2bclJQh,
+460,Safe and Sound - Radio Edit,NLSN,latin,energetic,0.72,120.0,0.64,0.79,0.0,https://open.spotify.com/track/340sV0G2e1h5jWsMyDRmc9,
+461,Forgot About,Priya Ragu,r&b,sad,0.34,67.0,0.15,0.59,0.11,https://open.spotify.com/track/5RyzgwMS1kkEYjCql0yEWT,
+462,Amsterdam,Olly James,edm,aggressive,0.91,130.2,0.15,0.52,0.0,https://open.spotify.com/track/0Kvb0cKIssQg1t7c5KCw0k,
+463,I Miss Myself (with HRVY),NOTD,pop,energetic,0.86,96.0,0.66,0.72,0.09,https://open.spotify.com/track/5YkmS18BehACOhIIeUqe6l,
+464,Belém,DAO,hip-hop,intense,0.67,100.0,0.3,0.77,0.14,https://open.spotify.com/track/74D5pms3OKB8xEem6KwLdY,
+465,God - Remastered 2010,John Lennon,rock,sad,0.27,112.8,0.18,0.64,0.23,https://open.spotify.com/track/7kipZd4tWx6Mu8kBgB2Z2r,
+466,Old Man,Andrelli,latin,chill,0.67,95.0,0.39,0.6,0.4,https://open.spotify.com/track/5ZXmCqIzh9cRaMMfdtHuyZ,
+467,Roll Some Mo,Lucky Daye,r&b,chill,0.51,74.7,0.37,0.41,0.26,https://open.spotify.com/track/5ym4GENsMc7VbZVYyulq84,
+468,Let Me Take You There (feat. Laura White) - ARTY Remix,Max Styler,edm,intense,0.74,126.1,0.29,0.48,0.03,https://open.spotify.com/track/0ylEU11YZmznWtvCJAQm2G,
+469,South of the Border (feat. Camila Cabello & Cardi B) - Sam Feldt Remix,Ed Sheeran,pop,energetic,0.86,110.0,0.49,0.79,0.22,https://open.spotify.com/track/3vQhEd4lOg4mAV6CHCgoHW,
+470,grass,MF Eistee,hip-hop,chill,0.37,166.1,0.59,0.8,0.49,https://open.spotify.com/track/4fypvLcaDU7pdHJ5xlRFPV,
+471,Listen To What The Man Said - Remastered 2014,Wings,rock,chill,0.62,113.2,0.62,0.5,0.18,https://open.spotify.com/track/0SkpjIqhANcC2QQu8DIuwG,
+472,Running Out - Samuraii Remix,Matoma,latin,sad,0.31,185.8,0.22,0.52,0.34,https://open.spotify.com/track/3bu38wOOaBOOf4OYi23R6a,
+473,Like I Used To,Tinashe,r&b,chill,0.6,159.8,0.39,0.72,0.57,https://open.spotify.com/track/3fMKnwiByu9yfeD5ISn9Et,
+474,Stop,RetroVision,edm,energetic,0.94,126.0,0.51,0.61,0.03,https://open.spotify.com/track/73xVeCpXubWTt4okmGRZQ6,
+475,Takeaway (feat. Lennon Stella),The Chainsmokers,pop,chill,0.51,85.3,0.36,0.29,0.12,https://open.spotify.com/track/6wo37KVqFJhtuxPTpLCcfe,
+476,December - Chillaxed,The Breed,hip-hop,relaxed,0.44,140.0,0.65,0.7,0.01,https://open.spotify.com/track/7ALj2jRLBUaWXnW89GlAbz,
+477,Crippled Inside - Remastered 2010,John Lennon,rock,chill,0.61,165.6,0.68,0.55,0.19,https://open.spotify.com/track/5CG4RXjli90Zd1KDalPqeK,
+478,Fall At Your Feet,Lucy Neville,latin,intense,0.67,110.0,0.11,0.71,0.11,https://open.spotify.com/track/69lKbD1RGW41qnsksqtMuq,
+479,Down for You (feat. BJ the Chicago Kid),Kehlani,r&b,intense,0.71,79.5,0.35,0.48,0.46,https://open.spotify.com/track/6DkmFhzJrkVhDlcgcEy7Pc,
+480,Moving Mountains (feat. Ollie Green) - GATTÜSO Remix,Disco Fries,edm,energetic,0.93,122.0,0.62,0.64,0.05,https://open.spotify.com/track/0V3hcG44S4Qg5QgJfQgrEq,
+481,All the Time,Zara Larsson,pop,energetic,0.8,102.0,0.5,0.67,0.18,https://open.spotify.com/track/3OTSBoYKO7HzGVj8Bu2OH9,
+482,Friendly Candy,Burrito Brown,hip-hop,intense,0.67,89.0,0.05,0.56,0.48,https://open.spotify.com/track/5whd3bsCbU8yuQGfFY3w7U,
+483,You're Sixteen (You’re Beautiful And You’re Mine),Ringo Starr,rock,happy,0.7,125.3,0.85,0.68,0.09,https://open.spotify.com/track/24IHwt3oO37js9tC48hWMr,
+484,Feels Like Home - Radio Edit,The Him,latin,energetic,0.83,122.1,0.5,0.65,0.03,https://open.spotify.com/track/7MCgEv2ovQuxfijz2WZ4kH,
+485,Sanctuary (feat. Big K.R.I.T.),ELHAE,r&b,energetic,0.67,76.7,0.67,0.54,0.12,https://open.spotify.com/track/5hYijRB4AJYveUDXBrbslS,
+486,Don't Worry (feat. Aloe Blacc),Mesto,edm,energetic,0.73,126.0,0.55,0.74,0.14,https://open.spotify.com/track/0KwlzQaySxzPkt0nELecnx,
+487,What I Like About You (feat. Theresa Rex),Jonas Blue,pop,energetic,0.8,102.5,0.55,0.46,0.29,https://open.spotify.com/track/4NSW0Km5ZG60L8FthUebPJ,
+488,Homesick,Kazam,hip-hop,sad,0.37,75.9,0.33,0.4,0.83,https://open.spotify.com/track/07PnRpdo0I4sEKahf0Os8l,
+489,Let Me Roll It - Remastered 2010,Paul McCartney,rock,chill,0.41,172.6,0.52,0.34,0.03,https://open.spotify.com/track/09fyn2OvOyE55zYnQnZbGY,
+490,Montrose Ave,Y.V.E. 48,latin,chill,0.58,122.0,0.67,0.69,0.0,https://open.spotify.com/track/1kFu2TuUmsARXGYc2eYXiC,
+491,Won't Cope with It,Alina Amuri,r&b,chill,0.51,148.1,0.43,0.72,0.01,https://open.spotify.com/track/6e4upSHc7KQEFqBsmV6zUS,
+492,Antidote (feat. Nico M),Ken Takano,edm,chill,0.96,126.0,0.39,0.62,0.2,https://open.spotify.com/track/0rQI0E2VujvJ2bwcNNvHOi,
+493,With You,Kaskade,pop,energetic,0.92,172.2,0.53,0.36,0.12,https://open.spotify.com/track/1xK7enJZVdv37fnnxoZlPq,
+494,Atrebor,Flughand,hip-hop,chill,0.5,82.1,0.54,0.8,0.59,https://open.spotify.com/track/6LoeOsb4PfpP0ph9iMsvUf,
+495,Power To The People,John Lennon,rock,energetic,0.7,113.2,0.75,0.61,0.0,https://open.spotify.com/track/1XT3v8CIGQ1pbbSOhv8sS4,
+496,Journey - Radio Mix,BUNT.,latin,melancholic,0.44,123.9,0.41,0.5,0.32,https://open.spotify.com/track/66MrwENuBlVccH7t848vjD,
+497,Banana Clip,Miguel,r&b,energetic,0.71,85.0,0.61,0.64,0.1,https://open.spotify.com/track/6xagjcywpcyNFghafZPQJv,
+498,Flames (with ZAYN) - R3HAB & Skytech VIP Remix,R3HAB,edm,aggressive,0.79,80.4,0.17,0.35,0.01,https://open.spotify.com/track/4LJe8VkIe2j6CQl1iCp9v5,
+499,Body Back (feat. Maia Wright),Gryffin,pop,energetic,0.83,123.0,0.49,0.69,0.09,https://open.spotify.com/track/1z1XegUChLLQfcbtIK8ABn,
+500,On My Mind,Juan Rios,hip-hop,relaxed,0.28,168.3,0.66,0.54,0.87,https://open.spotify.com/track/5Use6EepmS9Z7wAUPy3Kp4,
+501,Another Day,Paul McCartney,rock,relaxed,0.4,122.2,0.83,0.71,0.18,https://open.spotify.com/track/1ixeHnO23pDi2A0AWBWmKh,
+502,Little Do You Know,Campsite Dream,latin,intense,0.76,95.0,0.35,0.7,0.08,https://open.spotify.com/track/5lIat5pyge2yKkV20FlgQ7,
+503,OTW,Khalid,r&b,intense,0.68,73.0,0.28,0.65,0.18,https://open.spotify.com/track/6Hgh47WXVKtXN5zGOu0hjI,
+504,Without You,Thomas Gold,edm,intense,0.75,128.1,0.26,0.52,0.02,https://open.spotify.com/track/1Mwkihf9RgewFpE15q3Xsa,
+505,Not Ok,Kygo,pop,chill,0.66,105.0,0.41,0.62,0.03,https://open.spotify.com/track/6aoGtdWXBkYQ2O2wnyIz2x,
+506,meditate minds,digitalluc,hip-hop,melancholic,0.36,68.5,0.41,0.56,0.38,https://open.spotify.com/track/5Y4nAJYenoA15vWtRJllMP,
+507,If Not For You,George Harrison,rock,happy,0.76,116.1,0.83,0.6,0.21,https://open.spotify.com/track/5phKqpI3sIyHPo53q2Rabh,
+508,Almost Mine - Radio Edit,Wankelmut,latin,energetic,0.8,122.1,0.48,0.71,0.05,https://open.spotify.com/track/0elb6lDN4B5Ao3TWoXYUzs,
+509,Pray For Me (with Kendrick Lamar),The Weeknd,r&b,intense,0.68,100.6,0.19,0.73,0.08,https://open.spotify.com/track/77UjLW8j5UAGAGVGhR5oUK,
+510,In My Arms (feat. Norma Jean Martine),The Him,edm,energetic,0.96,123.0,0.56,0.72,0.07,https://open.spotify.com/track/1WQywsPBSyvw4QC4ZvmSbj,
+511,Ruin My Life,Zara Larsson,pop,energetic,0.7,124.9,0.58,0.67,0.42,https://open.spotify.com/track/5tAa8Uaqr4VvA3693mbIhU,
+512,Ensnared,Melodiesinfonie,hip-hop,chill,0.38,140.7,0.47,0.55,0.81,https://open.spotify.com/track/1p5jbuZMzTZUXOlmI8VRIl,
+513,(Just Like) Starting Over,John Lennon,rock,chill,0.79,99.1,0.42,0.7,0.3,https://open.spotify.com/track/7qkW1FftvUU5S2P1eNEBjr,
+514,Fade Away,Sam Feldt,latin,chill,0.71,105.1,0.39,0.69,0.03,https://open.spotify.com/track/1oLxfF4dmgoKunk9LCQBCX,
+515,Down,Noah Levi,r&b,chill,0.63,140.0,0.72,0.83,0.61,https://open.spotify.com/track/7leyDDstl7zDtwC0ZYoYTk,
+516,Escape,Thomas Gold,edm,aggressive,0.77,128.0,0.24,0.44,0.02,https://open.spotify.com/track/0lzLnZvdNTQATH88ySWAsV,
+517,I Wanna Know (feat. Bea Miller),NOTD,pop,energetic,0.72,119.9,0.6,0.66,0.03,https://open.spotify.com/track/18W92Zm1KjLCbUIszOhpkD,
+518,Devoted Passion,Figub Brazlevic,hip-hop,energetic,0.75,83.0,0.65,0.68,0.43,https://open.spotify.com/track/6oW0uYJZAR5RjOWBr9onVj,
+519,Let 'Em In - Remastered 2014,Wings,rock,chill,0.48,88.1,0.63,0.76,0.49,https://open.spotify.com/track/37RqEET1SYQaAcHDxDQLZY,
+520,Set The World (On Fire),Flatdisk,latin,energetic,0.72,124.0,0.48,0.71,0.17,https://open.spotify.com/track/1UtjCEfOU9JaAMuGIhBPBx,
+521,Honesty,Pink Sweat$,r&b,melancholic,0.2,79.8,0.42,0.62,0.92,https://open.spotify.com/track/5dXI2NV7X2c4anyLFbQdEX,
+522,We Found Love - Zack Martino & Kastra Remix,Sultan + Shepard,edm,aggressive,0.9,126.0,0.18,0.57,0.01,https://open.spotify.com/track/6xmCl1MwMH2CSJtQy9p4xa,
+523,Better With You,3LAU,pop,intense,0.75,102.0,0.25,0.57,0.02,https://open.spotify.com/track/3D37T7euWvVJ45evRmriIh,
+524,Sofa Stories,Moods,hip-hop,sad,0.42,84.0,0.17,0.55,0.47,https://open.spotify.com/track/4qv0hnIWqV1k1AksEY52RP,
+525,Mother - Remastered 2010,John Lennon,rock,melancholic,0.35,135.9,0.43,0.53,0.01,https://open.spotify.com/track/43Ud1IajwtBvw6ONj6aK2Q,
+526,Younger - Kygo Remix,Seinabo Sey,latin,chill,0.49,114.0,0.65,0.69,0.13,https://open.spotify.com/track/7vHshinTU8161w69EPbabY,
+527,Karussell,Remoe,r&b,chill,0.48,102.0,0.66,0.76,0.19,https://open.spotify.com/track/7DOv4eGZ0YH5hpgPF8iw0K,
+528,The G.O.A.T.,Oliver Heldens,edm,chill,0.92,126.0,0.36,0.68,0.0,https://open.spotify.com/track/1hUmqRBZpseNjByPAEW6AJ,
+529,"Carry On (from the Original Motion Picture ""POKÉMON Detective Pikachu"")",Kygo,pop,intense,0.7,121.8,0.27,0.59,0.38,https://open.spotify.com/track/3y3brCCecHC3Db18aIOnny,
+530,What Might Have Been,Robot Orchestra,hip-hop,sad,0.51,76.9,0.17,0.53,0.73,https://open.spotify.com/track/24LlCzV5XHVGSvIUa9Ke2G,
+531,Helen Wheels,Paul McCartney,rock,energetic,0.82,146.1,0.66,0.4,0.01,https://open.spotify.com/track/41TcraLQnuKmJuJ13nNwSd,
+532,From Me To You - Edit,Yolanda Be Cool,latin,energetic,0.96,124.0,0.6,0.63,0.11,https://open.spotify.com/track/1AgZA1lTtCXeIbhXrIup4W,
+533,Wanna Be,The Internet,r&b,melancholic,0.41,88.0,0.45,0.88,0.07,https://open.spotify.com/track/5GjisoOfsN8qagrax01T4y,
+534,Like Nobody - Denis First Remix,VAVO,edm,chill,0.93,124.0,0.4,0.67,0.12,https://open.spotify.com/track/176U6EwkFsWpSo1h9rTUuC,
+535,Polaroid,Jonas Blue,pop,energetic,0.9,114.0,0.47,0.65,0.29,https://open.spotify.com/track/6XqvFyJGdUD5IWee02ARKU,
+536,Focus,Phlocalyst,hip-hop,sad,0.15,80.0,0.07,0.5,0.72,https://open.spotify.com/track/5g3lpA0rVxdt4EtNwJQBQw,
+537,I Found Out - Remastered 2010,John Lennon,rock,energetic,0.67,181.1,0.51,0.58,0.02,https://open.spotify.com/track/1EYzr2S8PJmqUsRMkX3cSP,
+538,When It's Over,Sebastien,latin,intense,0.88,119.9,0.29,0.66,0.15,https://open.spotify.com/track/7yebvgOaP8l5WkYh59dPxh,
+539,Close,Ella Mai,r&b,sad,0.45,81.0,0.28,0.74,0.53,https://open.spotify.com/track/3KVlk3I9qKGTPFpkWA20nh,
+540,Faith (with Dolly Parton) [feat. Mr. Probz] - Jewelz & Sparks Remix,Galantis,edm,aggressive,0.96,128.0,0.19,0.72,0.0,https://open.spotify.com/track/2J7SwOy4hDMM13bckv87GD,
+541,Lost In Japan - Remix,Shawn Mendes,pop,intense,0.85,107.2,0.29,0.71,0.09,https://open.spotify.com/track/575NJxNUVDqwJGdzBrlLbv,
+542,Verdi,Wun Two,hip-hop,chill,0.47,112.1,0.44,0.91,0.08,https://open.spotify.com/track/4d4IrFVJFASjI1QC0zDKuv,
+543,Uncle Albert/Admiral Halsey,Paul McCartney,rock,relaxed,0.38,91.4,0.61,0.39,0.61,https://open.spotify.com/track/3dFfcTFKgz4zJTCiFUP5Wk,
+544,Been A While,Sam Feldt,latin,chill,0.69,120.0,0.39,0.78,0.42,https://open.spotify.com/track/4mPOYg53faLL6brBcoZ5T8,
+545,Petty Lover,Jaz Karis,r&b,chill,0.36,119.9,0.59,0.76,0.8,https://open.spotify.com/track/6d4E3KLrX4xiwx1DiIJefO,
+546,All To Me (feat. Lola Rhodes),Deekey,edm,aggressive,0.87,126.0,0.22,0.6,0.01,https://open.spotify.com/track/4cQD7ykxaVNIWml3GvNZwA,
+547,In Your Arms (with X Ambassadors),ILLENIUM,pop,aggressive,0.81,148.0,0.11,0.4,0.2,https://open.spotify.com/track/70YPzqSEwJvAIQ6nMs1cjY,
+548,Ballads for Backgrounds,Konteks,hip-hop,relaxed,0.38,172.1,0.63,0.76,0.75,https://open.spotify.com/track/0o7YSyPeTwuZXi4rn7NDlB,
+549,Instant Karma! (We All Shine On),John Lennon,rock,aggressive,0.93,119.9,0.14,0.62,0.0,https://open.spotify.com/track/2ZbFPXkcaYPq3tu1mLJkjk,
+550,Parecen Viernes,Marc Anthony,latin,happy,0.86,96.5,0.97,0.66,0.29,https://open.spotify.com/track/0dqfl4l45vqw2TnNrnbsy0,
+551,Broke,Andreya Triana,r&b,intense,0.61,186.0,0.34,0.47,0.47,https://open.spotify.com/track/2RZ9OA2VzFCRZDng151Yjs,
+552,Find You,ARTY,edm,chill,0.95,125.0,0.37,0.61,0.01,https://open.spotify.com/track/1d6rs8xeNToMutVoEwdWxm,
+553,I'm Not Alright,Loud Luxury,pop,energetic,0.86,122.0,0.69,0.88,0.08,https://open.spotify.com/track/7Ht0v0LWBCOEjmNQ0iMpNr,
+554,Aspen,Nokiaa,hip-hop,sad,0.41,110.1,0.19,0.83,0.08,https://open.spotify.com/track/0w7HY9VhJF5KHPqhOyY6Sg,
+555,Not Guilty - 2004 Mix,George Harrison,rock,sad,0.29,113.1,0.28,0.71,0.78,https://open.spotify.com/track/7ewtBCQfNha1hzKCubsufW,
+556,Tu Cariñito,Puerto Rican Power,latin,happy,0.87,93.7,0.92,0.69,0.33,https://open.spotify.com/track/2kBgJXGbVA6WcA40IFA9KF,
+557,Women Who Look Like You (feat. Guapdad 4000),JP Saxe,r&b,chill,0.5,87.2,0.81,0.66,0.59,https://open.spotify.com/track/6kb6eE0tLvCoNbPUVsShro,
+558,Beast (All as One),Dimitri Vegas & Like Mike,edm,chill,0.98,135.2,0.39,0.33,0.03,https://open.spotify.com/track/3wSrPtJpnGaUC2hOmJy0BV,
+559,SOS,Avicii,pop,chill,0.65,100.0,0.38,0.8,0.27,https://open.spotify.com/track/6nDKrPlXdpomGBgAlO7UdP,
+560,Leaving,High John,hip-hop,chill,0.29,111.6,0.47,0.43,0.89,https://open.spotify.com/track/1MmD2ICUPPyGxGDVypctcF,
+561,Heart Of The Country,Paul McCartney,rock,relaxed,0.32,172.8,0.86,0.47,0.87,https://open.spotify.com/track/22TOCwH0z9Mcwoa1tfQbro,
+562,La Mejor Versión de Mi - Remix,Natti Natasha,latin,happy,0.71,131.9,0.89,0.73,0.73,https://open.spotify.com/track/2dy3TKVDEbIeWxeIb8JWqZ,
+563,Kaleidoscope World (feat. Krista) - Radio Mix,Jenil,r&b,aggressive,0.86,128.0,0.17,0.69,0.02,https://open.spotify.com/track/1CmOc5SaNBaH3uXhLt15FX,
+564,Used To Love (with Dean Lewis) - SWACQ Remix,Martin Garrix,edm,energetic,0.73,125.0,0.47,0.77,0.2,https://open.spotify.com/track/2vfiK6HFMl34UzBxq4NNSK,
+565,Harder,Jax Jones,pop,happy,0.83,104.0,0.75,0.91,0.09,https://open.spotify.com/track/2b1BwUGGyKq0CoJd8G1B6M,
+566,Flashlight,Made in M,hip-hop,relaxed,0.12,148.2,0.7,0.73,0.83,https://open.spotify.com/track/2jT4R7AMB7SrA4hXOkylYo,
+567,Oh Yoko! - Remastered 2010,John Lennon,rock,happy,0.83,85.2,0.81,0.56,0.28,https://open.spotify.com/track/1RX0sGFlP6GYbpJhyNDzKz,
+568,Amor A Primera Vista,Los Angeles Azules,latin,happy,0.82,170.2,0.96,0.68,0.22,https://open.spotify.com/track/1E7RHPXA9sZ30qfms18J7J,
+569,Take It Higher,Jenil,r&b,energetic,0.87,128.0,0.72,0.77,0.01,https://open.spotify.com/track/4Ekvue7dDSQAPmtSUGhrK7,
+570,Not Alone - REGGIO Remix,Sick Individuals,edm,intense,0.88,128.0,0.29,0.69,0.0,https://open.spotify.com/track/1RES1p3VXofj02iOJ65ZaA,
+571,The Middle,Zedd,pop,chill,0.66,107.0,0.44,0.75,0.17,https://open.spotify.com/track/09IStsImFySgyp0pIQdqAc,
+572,For Sale,Mr. Collage,hip-hop,energetic,0.66,77.5,0.69,0.77,0.2,https://open.spotify.com/track/6crAYI7gZzmGHtKINtuUn7,
+573,Mull Of Kintyre,Wings,rock,melancholic,0.36,92.5,0.37,0.33,0.0,https://open.spotify.com/track/24brHv25QrIxV6MtdCKDiL,
+574,Yo No Sé Mañana,Luis Enrique,latin,energetic,0.83,95.2,0.73,0.65,0.65,https://open.spotify.com/track/7nDIflSHQXzaa8zupxwv3U,
+575,Sinulog Anthem - Original Mix,Jenil,r&b,energetic,0.92,128.0,0.55,0.57,0.0,https://open.spotify.com/track/58XL4UmErguprvN7oJQM03,
+576,Drop It,Tujamo,edm,aggressive,0.9,126.0,0.18,0.75,0.01,https://open.spotify.com/track/6BwN05qKw4Q8bNoq3rYuz7,
+577,Wanted,NOTD,pop,chill,0.67,96.0,0.38,0.69,0.18,https://open.spotify.com/track/1lGVyEkGHUz7Pg78QGaS4a,
+578,The Jam,Tru Comers,hip-hop,sad,0.43,77.7,0.18,0.69,0.09,https://open.spotify.com/track/1nNSbg1oXFH5AxyI1WRxkF,
+579,It Don't Come Easy,Ringo Starr,rock,energetic,0.74,123.1,0.65,0.63,0.08,https://open.spotify.com/track/0szKeS5WTmnMzFIgJCQllo,
+580,Tu Vida en la Mía,Marc Anthony,latin,happy,0.86,93.5,0.85,0.68,0.37,https://open.spotify.com/track/0amRhMUb9wYrDOmSD938AQ,
+581,Ambak,Jenil,r&b,aggressive,0.92,127.6,0.13,0.47,0.01,https://open.spotify.com/track/6Lx2NpY8Y0hdeM7bpjrXsH,
+582,I'll Be Here For You,Sick Individuals,edm,intense,0.92,127.7,0.34,0.51,0.06,https://open.spotify.com/track/0zBMCG1H2ym5ogC3Pfyc5s,
+583,Crash Into Me,Steve Aoki,pop,intense,0.81,115.0,0.34,0.67,0.0,https://open.spotify.com/track/6ksMjdec8b6C45TUawkAdu,
+584,Waking Dreams,damaa.beats,hip-hop,chill,0.24,80.0,0.54,0.72,0.74,https://open.spotify.com/track/14gE9N9Hx3WyLL1U3CnizM,
+585,Grow Old With Me,John Lennon,rock,sad,0.19,81.0,0.33,0.39,0.88,https://open.spotify.com/track/5wO14EzcJEdnaDRmI35PEP,
+586,Conteo Regresivo - Salsa Version,Gilberto Santa Rosa,latin,happy,0.72,163.9,0.96,0.78,0.78,https://open.spotify.com/track/5YfqVqJwjxiyhxvofbCnHp,
+587,Do You Mean (feat. Ty Dolla $ign & bülow),The Chainsmokers,r&b,energetic,0.67,100.0,0.57,0.6,0.1,https://open.spotify.com/track/0ZBP7LB2JvzoaKsBFElGRF,
+588,Buzzing (with Nevve),Audien,edm,intense,0.59,128.0,0.3,0.64,0.13,https://open.spotify.com/track/3McFoGzAMw63UDlS79C2RU,
+589,Need Your Love (with Noah Kahan),Gryffin,pop,energetic,0.76,104.1,0.52,0.58,0.16,https://open.spotify.com/track/1vsQb8n0icvMsFnL9663LM,
+590,cherry,Tom Doolie,hip-hop,sad,0.43,118.9,0.34,0.59,0.48,https://open.spotify.com/track/51mcuqQpPcsMRZ5KW0A0In,
+591,Silly Love Songs - Remastered 2014,Wings,rock,chill,0.47,125.0,0.81,0.74,0.13,https://open.spotify.com/track/3uiMBldZ07pW0ySHDX5gzE,
+592,Talento De Televisión,Willie Colón,latin,happy,0.8,104.9,0.94,0.78,0.7,https://open.spotify.com/track/3fRIuTih8bzc0vtY9fHhvF,
+593,Hotel Walls,Smith & Thell,r&b,intense,0.69,141.8,0.31,0.53,0.01,https://open.spotify.com/track/0IZoBFaTUG79KBfKlv8zmG,
+594,All The Time,Marc Benjamin,edm,intense,0.91,126.0,0.35,0.64,0.0,https://open.spotify.com/track/5UA6rAsMTn0okgp95isGrl,
+595,Good Things Fall Apart (with Jon Bellion),ILLENIUM,pop,chill,0.59,144.0,0.44,0.64,0.01,https://open.spotify.com/track/6pooRNiLyYpxZeIA5kJ5EX,
+596,taiyō,lōland,hip-hop,sad,0.52,87.7,0.19,0.47,0.81,https://open.spotify.com/track/5qCr1Rq9otIdSC2WyAJ1fH,
+597,Real Love - Anthology 2 Version,The Beatles,rock,chill,0.68,175.8,0.42,0.39,0.05,https://open.spotify.com/track/4kjrHvBGgrRx1X14sK6pnb,
+598,Nunca Es Suficiente,Los Angeles Azules,latin,chill,0.5,94.0,0.8,0.8,0.39,https://open.spotify.com/track/0HlMshB5JmZjPNbOuOgFHN,
+599,Cross Me (feat. Chance the Rapper & PnB Rock),Ed Sheeran,r&b,energetic,0.79,95.0,0.61,0.75,0.21,https://open.spotify.com/track/4wuCQX7JvAZLlrcmH4AeZF,
+600,Ghost - The Him Remix,Au/Ra,edm,energetic,0.82,126.1,0.58,0.59,0.09,https://open.spotify.com/track/2SRBUah0IJcE8hiVxvuAUX,
